@@ -1,0 +1,799 @@
+{
+ "_stat": [
+  {
+   "id": "s1",
+   "nilai": "9",
+   "nilai_en": "",
+   "akhiran": "+",
+   "auto": "tahun",
+   "label_id": "tahun pengalaman",
+   "label_en": "years of experience"
+  },
+  {
+   "id": "s2",
+   "nilai": "Puluhan ribu",
+   "nilai_en": "Tens of thousands",
+   "akhiran": "",
+   "auto": "",
+   "label_id": "Ha areal yang sudah dikelola",
+   "label_en": "Ha of land managed so far"
+  },
+  {
+   "id": "s3",
+   "nilai": "6",
+   "nilai_en": "",
+   "akhiran": "",
+   "auto": "karier",
+   "label_id": "posisi karier",
+   "label_en": "career positions"
+  },
+  {
+   "id": "s4",
+   "nilai": "10",
+   "nilai_en": "",
+   "akhiran": "+",
+   "auto": "",
+   "label_id": "pelatihan & sertifikasi",
+   "label_en": "trainings & certificates"
+  },
+  {
+   "id": "s5",
+   "nilai": "Otomasi GIS",
+   "nilai_en": "GIS automation",
+   "akhiran": "",
+   "auto": "",
+   "label_id": "aktif mengembangkan alat untuk mengotomasi pekerjaan GIS",
+   "label_en": "actively developing tools that automate GIS work"
+  }
+ ],
+ "_karier": [
+  {
+   "id": "r1",
+   "jabatan": "GIS & Drone Assistant",
+   "perusahaan": "PT Raja Palma (Sungai Budi Group)",
+   "mulai": "2026-07",
+   "selesai": "",
+   "uraian_id": "Melaksanakan pemetaan drone ±14.000 Ha, mengelola geodatabase dan QC data, mengembangkan GeoAI untuk palm counting, serta mendukung perencanaan, monitoring, dan koordinasi tim GIS.",
+   "uraian_en": "Conducting drone mapping of ±14,000 Ha, managing geodatabase and QC data, developing GeoAI for palm counting, and supporting the planning, monitoring, and coordination of the GIS team."
+  },
+  {
+   "id": "r2",
+   "jabatan": "Project Leader",
+   "perusahaan": "GIS & Drone Survey",
+   "mulai": "2025-09",
+   "selesai": "2026-06",
+   "uraian_id": "Memimpin survei lahan ±200 Ha dan pemetaan drone ±3.100 Ha, menghasilkan orthomosaic, DEM, database spasial, serta mengembangkan GeoAI untuk palm counting dan penyusunan peta teknis operasional kebun.",
+   "uraian_en": "Led a land survey of ±200 Ha and drone mapping of ±3,100 Ha, resulting in orthomosaic, DEM, spatial databases, and developed GeoAI for palm counting and the preparation of technical operational maps for the plantation."
+  },
+  {
+   "id": "r3",
+   "jabatan": "Operational Planner",
+   "perusahaan": "PT Mahakarya Perdana Gemilang (Sinarmas Forestry)",
+   "mulai": "2024-12",
+   "selesai": "2025-09",
+   "uraian_id": "Memimpin tim GIS, memetakan drone ±20.000 Ha, menyusun perencanaan dan peta operasional, serta mengelola monitoring dan verifikasi pekerjaan berbasis spasial.",
+   "uraian_en": "Leading the GIS team, mapping ±20,000 Ha with drones, preparing planning and operational maps, and managing spatial-based work monitoring and verification."
+  },
+  {
+   "id": "r4",
+   "jabatan": "GIS Staff",
+   "perusahaan": "PT Pratama Nusantara Sakti",
+   "mulai": "2021-09",
+   "selesai": "2024-12",
+   "uraian_id": "Mengelola geodatabase dan peta operasional, memverifikasi luasan serta progres pekerjaan, menganalisis foto drone, dan mengendalikan data assessment serta administrasi survei untuk mendukung operasional perkebunan.",
+   "uraian_en": "Managing geodatabase and operational maps, verifying the extent and progress of work, analyzing drone photos, and controlling assessment data and survey administration to support plantation operations."
+  },
+  {
+   "id": "r5",
+   "jabatan": "Planning Survey & QA",
+   "perusahaan": "PT Bangkit Santia Margo",
+   "mulai": "2017-09",
+   "selesai": "2020-05",
+   "uraian_id": "Melaksanakan QA, survei inventori dan pengukuran areal tebu menggunakan alat ukur lapangan, serta menyusun laporan dan rekomendasi teknis sebagai bahan evaluasi dan perencanaan produksi.",
+   "uraian_en": "Conducting QA, inventory surveys and sugarcane area measurements using field measurement tools, as well as preparing technical reports and recommendations as material for evaluation and production planning."
+  },
+  {
+   "id": "r1797468033510",
+   "jabatan": "Planning, Inventory & Quality Assessment Staff",
+   "perusahaan": "PT Pratama Nusantara Sakti",
+   "mulai": "2020-05",
+   "selesai": "2021-08",
+   "uraian_id": "Melaksanakan QA, survei inventori dan pengukuran lahan tebu, mengoperasikan peralatan survei, memimpin tim lapangan, serta menyusun laporan evaluasi pekerjaan sesuai SOP perusahaan.",
+   "uraian_en": "Conducting QA, inventory surveys and sugarcane field measurements, operating survey equipment, leading field teams, and preparing work evaluation reports in accordance with company SOPs."
+  }
+ ],
+ "_pelatihan": [
+  {
+   "id": "p1",
+   "judul": "Pengolahan Foto Udara Multispektral & NDVI",
+   "penyelenggara": "Aksara",
+   "tahun": "Nov 2026",
+   "file": "sertifikat/sert-ndvi.jpg"
+  },
+  {
+   "id": "p2",
+   "judul": "Klinik SIG Dasar Batch 13",
+   "penyelenggara": "Universitas Terbuka",
+   "tahun": "2026",
+   "file": "sertifikat/sert-ut.jpg"
+  },
+  {
+   "id": "p3",
+   "judul": "GeoAI: Deep Learning Deteksi Pohon Sawit",
+   "penyelenggara": "Geonata",
+   "tahun": "2025",
+   "file": "sertifikat/sert-geoai.jpg"
+  },
+  {
+   "id": "p4",
+   "judul": "Pengolahan Foto Udara PPK pada UAV",
+   "penyelenggara": "Geodemy.id",
+   "tahun": "2025",
+   "file": "sertifikat/sert-ppk.jpg"
+  },
+  {
+   "id": "p5",
+   "judul": "Drone untuk Pemetaan",
+   "penyelenggara": "Geonata",
+   "tahun": "2025",
+   "file": "sertifikat/sert-drone-pemetaan.jpg"
+  },
+  {
+   "id": "p6",
+   "judul": "GIS untuk Kawasan Hutan Lindung",
+   "penyelenggara": "Langen Teknik Satria",
+   "tahun": "2025",
+   "file": "sertifikat/sert-hutan-lindung.jpg"
+  },
+  {
+   "id": "p7",
+   "judul": "Bootcamp QGIS Analisis Geospasial",
+   "penyelenggara": "Aksara Lab",
+   "tahun": "2024",
+   "file": "sertifikat/sert-qgis.jpg"
+  },
+  {
+   "id": "p8",
+   "judul": "Pengolahan Foto Udara, DEM & Orthophoto",
+   "penyelenggara": "Aksara Consultant",
+   "tahun": "2024",
+   "file": "sertifikat/sert-dem.jpg"
+  },
+  {
+   "id": "p9",
+   "judul": "Pengolahan Foto Udara",
+   "penyelenggara": "Aksara Consultant",
+   "tahun": "2024",
+   "file": "sertifikat/sert-foto-udara.jpg"
+  },
+  {
+   "id": "p10",
+   "judul": "Drone Imagery Processing, Agisoft Metashape",
+   "penyelenggara": "Langen Teknik Satria",
+   "tahun": "2024",
+   "file": "sertifikat/sert-metashape.jpg"
+  },
+  {
+   "id": "p11",
+   "judul": "Operational Training Program Batch 16",
+   "penyelenggara": "PT Pratama Nusantara Sakti",
+   "tahun": "2020",
+   "file": "sertifikat/sert-ot.jpg"
+  },
+  {
+   "id": "p12",
+   "judul": "Webinar Blunder Pengolahan Data GNSS",
+   "penyelenggara": "Geodemy.id",
+   "tahun": "2025",
+   "file": "sertifikat/sert-webinar-gnss.jpg"
+  },
+  {
+   "id": "p13",
+   "judul": "Webinar Revolusi GeoAI: Machine Learning dan Deep Learning",
+   "penyelenggara": "Geodemy.id",
+   "tahun": "2025",
+   "file": "sertifikat/sert-webinar-geoai.jpg"
+  },
+  {
+   "id": "p14",
+   "judul": "Webinar Pemanfaatan Drone untuk Perkotaan",
+   "penyelenggara": "Geodemy.id",
+   "tahun": "2025",
+   "file": "sertifikat/sert-webinar-drone-kota.jpg"
+  }
+ ],
+ "k1": {
+  "s": "Menu",
+  "id": "Beranda",
+  "en": "Home",
+  "t": 1
+ },
+ "k2": {
+  "s": "Menu",
+  "id": "Profil",
+  "en": "Profile",
+  "t": 1
+ },
+ "k3": {
+  "s": "Menu",
+  "id": "Proyek",
+  "en": "Projects",
+  "t": 1
+ },
+ "k4": {
+  "s": "Menu",
+  "id": "Toolbox",
+  "en": "Toolbox",
+  "t": 0
+ },
+ "k5": {
+  "s": "Menu",
+  "id": "Galeri",
+  "en": "Gallery",
+  "t": 1
+ },
+ "k6": {
+  "s": "Menu",
+  "id": "Karier",
+  "en": "Career",
+  "t": 1
+ },
+ "k7": {
+  "s": "Menu",
+  "id": "Kontak",
+  "en": "Contact",
+  "t": 1
+ },
+ "k8": {
+  "s": "Beranda (atas)",
+  "id": "Satria Putra",
+  "en": "Satria Putra",
+  "t": 0
+ },
+ "k9": {
+  "s": "Beranda (atas)",
+  "id": "GIS Specialist · Planning &amp; Survey · Drone Mapping",
+  "en": "GIS Specialist · Planning &amp; Survey · Drone Mapping",
+  "t": 0
+ },
+ "k10": {
+  "s": "Beranda (atas)",
+  "id": "GIS &amp; Drone Specialist dengan pengalaman lebih dari 9 tahun di sektor perkebunan dan kehutanan (sawit, tebu, dan HTI), menguasai survei, pemetaan drone, pengolahan citra, geodatabase, analisis spasial, serta QC data. Berpengalaman mengembangkan GeoAI/YOLO untuk palm counting, otomatisasi GIS, perencanaan operasional, dan memimpin tim survei dalam mendukung kebutuhan serta pengambilan keputusan manajemen.",
+  "en": "GIS &amp; Drone Specialist with over 9 years of experience in the plantation and forestry sectors (oil palm, sugarcane, and Industrial Plantation Forests), proficient in surveying, drone mapping, image processing, geodatabase, spatial analysis, and data QC. Experienced in developing GeoAI/YOLO for palm counting, GIS automation, operational planning, and leading survey teams to support management needs and decision-making.",
+  "t": 1
+ },
+ "k11": {
+  "s": "Beranda (atas)",
+  "id": "Lihat proyek",
+  "en": "See projects",
+  "t": 1
+ },
+ "k12": {
+  "s": "Beranda (atas)",
+  "id": "Hubungi saya",
+  "en": "Contact me",
+  "t": 1
+ },
+ "k20": {
+  "s": "Profil dan keahlian",
+  "id": "Profil",
+  "en": "Profile",
+  "t": 1
+ },
+ "k21": {
+  "s": "Profil dan keahlian",
+  "id": "GIS &amp; Drone Specialist dengan pengalaman lebih dari 9 tahun di sektor perkebunan dan kehutanan (sawit, tebu, dan HTI/Eucalyptus). Menguasai survei lapangan, pemetaan drone, pengolahan orthomosaic dan DEM, manajemen geodatabase, analisis spasial, serta QC data. Berpengalaman mengembangkan solusi GeoAI/YOLO dan toolbox otomatisasi GIS, memimpin tim survei, serta berkoordinasi lintas departemen untuk mendukung perencanaan dan efisiensi operasional.",
+  "en": "GIS &amp; Drone Specialist with over 9 years of experience in the plantation and forestry sectors (palm oil, sugarcane, and Industrial Plantation Forests/Eucalyptus). Proficient in field surveys, drone mapping, orthomosaic and DEM processing, geodatabase management, spatial analysis, and data QC. Experienced in developing GeoAI/YOLO and toolbox GIS automation solutions, leading survey teams, and coordinating across departments to support planning and operational efficiency.",
+  "t": 1
+ },
+ "k22": {
+  "s": "Profil dan keahlian",
+  "id": "Universitas Terbuka, S1 Perencanaan Wilayah dan Kota (2025 – sekarang).",
+  "en": "Universitas Terbuka, Urban and Regional Planning (2025 – present).",
+  "t": 1
+ },
+ "k23": {
+  "s": "Profil dan keahlian",
+  "id": "GIS &amp; Software",
+  "en": "GIS &amp; Software",
+  "t": 0
+ },
+ "k24": {
+  "s": "Profil dan keahlian",
+  "id": "ArcGIS Desktop &amp; Pro, QGIS, Global Mapper, eCognition Oil Palm Application, Microsoft Office",
+  "en": "ArcGIS Desktop &amp; Pro, QGIS, Global Mapper, eCognition Oil Palm Application, Microsoft Office",
+  "t": 0
+ },
+ "k25": {
+  "s": "Profil dan keahlian",
+  "id": "Drone &amp; Fotogrametri",
+  "en": "Drone &amp; Photogrammetry",
+  "t": 1
+ },
+ "k26": {
+  "s": "Profil dan keahlian",
+  "id": "DJI Series (DJI Matrice 4 Thermal, DJI Air 3S, DJI Mini Series, DJI Mavic Series), Autel EVO II Pro V3 &amp; Software Agisoft Metashape",
+  "en": "DJI Series (DJI Matrice 4 Thermal, DJI Air 3S, DJI Mini Series, DJI Mavic Series), Autel EVO II Pro V3 &amp; Software Agisoft Metashape",
+  "t": 0
+ },
+ "k27": {
+  "s": "Profil dan keahlian",
+  "id": "Survei Lapangan",
+  "en": "Field Survey",
+  "t": 1
+ },
+ "k28": {
+  "s": "Profil dan keahlian",
+  "id": "Theodolite, Auto Level, GPS Garmin, kompas",
+  "en": "Theodolite, Auto Level, GPS Garmin, kompas",
+  "t": 0
+ },
+ "k29": {
+  "s": "Profil dan keahlian",
+  "id": "Remote Sensing",
+  "en": "Remote Sensing",
+  "t": 0
+ },
+ "k30": {
+  "s": "Profil dan keahlian",
+  "id": "Copernicus, Sentinel-2, Landsat, PlanetScope, Google Earth, SiPongi, NASA FIRMS",
+  "en": "Copernicus, Sentinel-2, Landsat, PlanetScope, Google Earth, SiPongi, NASA FIRMS",
+  "t": 0
+ },
+ "k31": {
+  "s": "Profil dan keahlian",
+  "id": "Analisis Spasial",
+  "en": "Spatial Analysis",
+  "t": 1
+ },
+ "k32": {
+  "s": "Profil dan keahlian",
+  "id": "Pemetaan tematik, analisis raster &amp; vektor, land cover, topology dan QC geodatabase",
+  "en": "Thematic mapping, raster &amp; vector analysis, land cover, topology and geodatabase QC",
+  "t": 1
+ },
+ "k33": {
+  "s": "Profil dan keahlian",
+  "id": "Planning &amp; Reporting",
+  "en": "Planning &amp; Reporting",
+  "t": 1
+ },
+ "k34": {
+  "s": "Profil dan keahlian",
+  "id": "Hectare Statement, Micro planning, SOP, Dashboard GIS, Data Driven Pages &amp; Atlas",
+  "en": "Hectare Statement, Micro planning, SOP, Dashboard GIS, Data Driven Pages &amp; Atlas",
+  "t": 0
+ },
+ "k35": {
+  "s": "Proyek unggulan",
+  "id": "Proyek unggulan",
+  "en": "Featured projects",
+  "t": 1
+ },
+ "k36": {
+  "s": "Proyek unggulan",
+  "id": "Tiap proyek: masalahnya, yang saya kerjakan, dan hasilnya. Ketuk foto untuk memperbesar.",
+  "en": "Each project: the problem, what I did, and the result. Tap a photo to enlarge.",
+  "t": 1
+ },
+ "k37": {
+  "s": "Proyek unggulan",
+  "id": "PT Mahakarya Perdana Gemilang · 2024–2025",
+  "en": "PT Mahakarya Perdana Gemilang · 2024–2025",
+  "t": 0
+ },
+ "k38": {
+  "s": "Proyek unggulan",
+  "id": "Alur drone mapping pertama di perusahaan",
+  "en": "Drone mapping workflow, first at the company",
+  "t": 1
+ },
+ "k39": {
+  "s": "Proyek unggulan",
+  "id": "Masalah",
+  "en": "Problem",
+  "t": 1
+ },
+ "k40": {
+  "s": "Proyek unggulan",
+  "id": "Drone perusahaan hanya menghasilkan foto dokumentasi tanpa georeferensi, dan perencanaan memakai citra Sentinel-2 yang kurang detail.",
+  "en": "Company drones produced only ordinary documentation photos with no georeference, and planning relied on blurry Sentinel-2 imagery.",
+  "t": 1
+ },
+ "k41": {
+  "s": "Proyek unggulan",
+  "id": "Pendekatan",
+  "en": "Approach",
+  "t": 1
+ },
+ "k42": {
+  "s": "Proyek unggulan",
+  "id": "Menyusun alur terstruktur dengan waypoint native DJI Air 3S, diolah menjadi orthomosaic, lalu di-overlay dengan SHP yang ada.",
+  "en": "Set up a structured workflow with DJI Air 3S native waypoints, processing into orthomosaic, and overlay with existing SHP.",
+  "t": 1
+ },
+ "k43": {
+  "s": "Proyek unggulan",
+  "id": "Hasil",
+  "en": "Result",
+  "t": 1
+ },
+ "k44": {
+  "s": "Proyek unggulan",
+  "id": "Hasil terbang menjadi data geospasial yang bisa dianalisis dan di-overlay.",
+  "en": "Flight results became geospatial data that can be analysed and overlaid.",
+  "t": 1
+ },
+ "k45": {
+  "s": "Proyek unggulan",
+  "id": "Sebelum: Sentinel-2",
+  "en": "Before: Sentinel-2",
+  "t": 1
+ },
+ "k46": {
+  "s": "Proyek unggulan",
+  "id": "Sesudah: orthomosaic",
+  "en": "After: orthomosaic",
+  "t": 1
+ },
+ "k47": {
+  "s": "Proyek unggulan",
+  "id": "GIS &amp; Drone Survey · Autel EVO II Pro V3 · setelah survei lahan 200 Ha",
+  "en": "GIS &amp; Drone Survey · Autel EVO II Pro V3 · after the 200 Ha land survey",
+  "t": 1
+ },
+ "k48": {
+  "s": "Proyek unggulan",
+  "id": "Drone mapping 3.100 Ha dengan palm counting",
+  "en": "Drone mapping 3,100 Ha with palm counting",
+  "t": 1
+ },
+ "k49": {
+  "s": "Proyek unggulan",
+  "id": "Masalah",
+  "en": "Problem",
+  "t": 1
+ },
+ "k50": {
+  "s": "Proyek unggulan",
+  "id": "Populasi pokok sawit di ribuan hektare harus dihitung akurat dan cepat.",
+  "en": "Palm population on thousands of hectares must be counted accurately and quickly.",
+  "t": 1
+ },
+ "k51": {
+  "s": "Proyek unggulan",
+  "id": "Pendekatan",
+  "en": "Approach",
+  "t": 1
+ },
+ "k52": {
+  "s": "Proyek unggulan",
+  "id": "Perencanaan misi KML, akuisisi udara, pengolahan Metashape, digitasi landuse, deteksi otomatis, lalu cek manual di ArcGIS.",
+  "en": "Mission planning in KML, aerial acquisition, Metashape processing, landuse digitizing, automatic detection, then manual crosscheck in ArcGIS.",
+  "t": 1
+ },
+ "k53": {
+  "s": "Proyek unggulan",
+  "id": "Hasil",
+  "en": "Result",
+  "t": 1
+ },
+ "k54": {
+  "s": "Proyek unggulan",
+  "id": "Orthomosaic, DEM, landuse dan land cover, serta deteksi otomatis ribuan pohon sawit dalam satu alur.",
+  "en": "Orthomosaic, DEM, landuse and land cover, and automatic detection of thousands of palms in one pipeline.",
+  "t": 1
+ },
+ "k55": {
+  "s": "Proyek unggulan",
+  "id": "Import data",
+  "en": "Import data",
+  "t": 1
+ },
+ "k56": {
+  "s": "Proyek unggulan",
+  "id": "Tentukan blok",
+  "en": "Define blocks",
+  "t": 1
+ },
+ "k57": {
+  "s": "Proyek unggulan",
+  "id": "Deteksi pokok",
+  "en": "Detect palms",
+  "t": 1
+ },
+ "k58": {
+  "s": "Proyek unggulan",
+  "id": "Analisis tajuk",
+  "en": "Analyze crown size",
+  "t": 1
+ },
+ "k59": {
+  "s": "Proyek unggulan",
+  "id": "Analisis anomali",
+  "en": "Analyze anomaly",
+  "t": 1
+ },
+ "k60": {
+  "s": "Proyek unggulan",
+  "id": "Ekspor shapefile",
+  "en": "Export shapefile",
+  "t": 1
+ },
+ "k61": {
+  "s": "Proyek unggulan",
+  "id": "Project Leader · Sep 2025 – Jun 2026",
+  "en": "Project Leader · Sep 2025 – Jun 2026",
+  "t": 0
+ },
+ "k62": {
+  "s": "Proyek unggulan",
+  "id": "Survei pembebasan lahan sawit ±200 Ha",
+  "en": "Land acquisition survey, ±200 Ha",
+  "t": 1
+ },
+ "k63": {
+  "s": "Proyek unggulan",
+  "id": "Masalah",
+  "en": "Problem",
+  "t": 1
+ },
+ "k64": {
+  "s": "Proyek unggulan",
+  "id": "Perencanaan infrastruktur butuh status lahan, sungai, dan sumber air yang jelas.",
+  "en": "Infrastructure planning needed clear land status, rivers, and water sources.",
+  "t": 1
+ },
+ "k65": {
+  "s": "Proyek unggulan",
+  "id": "Pendekatan",
+  "en": "Approach",
+  "t": 1
+ },
+ "k66": {
+  "s": "Proyek unggulan",
+  "id": "Memimpin tim survei GPS lapangan dengan Garmin 79S, lalu mendigitasi status lahan.",
+  "en": "Led a field GPS survey team with Garmin 79S, then digitized land status.",
+  "t": 1
+ },
+ "k67": {
+  "s": "Proyek unggulan",
+  "id": "Hasil",
+  "en": "Result",
+  "t": 1
+ },
+ "k68": {
+  "s": "Proyek unggulan",
+  "id": "Lahan terklasifikasi Secure dan To Be Secure, dilaporkan ke manajemen.",
+  "en": "Land classified as Secure and To Be Secure, reported to management.",
+  "t": 1
+ },
+ "k69": {
+  "s": "Proyek unggulan",
+  "id": "PT Raja Palma · Sungai Budi Group · 2026",
+  "en": "PT Raja Palma · Sungai Budi Group · 2026",
+  "t": 0
+ },
+ "k70": {
+  "s": "Proyek unggulan",
+  "id": "Data spasial dan Hectare Statement ±14.600 Ha",
+  "en": "Spatial data and Hectare Statement, ±14,600 Ha",
+  "t": 1
+ },
+ "k71": {
+  "s": "Proyek unggulan",
+  "id": "Survei drone, orthomosaic dan DEM, digitasi landuse, QC geodatabase, sensus pokok, dan payment mapping kontraktor. Hasil luasan dan palm counting disusun ke dalam Hectare Statement untuk seluruh areal ±14.600 Ha. Juga melatih 4 GIS/drone pilot dari 4 PT/kebun.",
+  "en": "Drone survey, orthomosaic and DEM, landuse digitizing, geodatabase QC, palm census, and contractor payment mapping. Area results and palm counts are compiled into the Hectare Statement for the whole ±14,600 Ha estate. Also trained 4 GIS/drone pilots from 4 estates.",
+  "t": 1
+ },
+ "k72": {
+  "s": "Proyek unggulan",
+  "id": "Orthomosaic",
+  "en": "Orthomosaic",
+  "t": 0
+ },
+ "k73": {
+  "s": "Proyek unggulan",
+  "id": "Digitasi landuse",
+  "en": "Landuse digitizing",
+  "t": 1
+ },
+ "k74": {
+  "s": "Toolbox",
+  "id": "Toolbox ArcGIS",
+  "en": "Toolbox ArcGIS",
+  "t": 0
+ },
+ "k75": {
+  "s": "Toolbox",
+  "id": "Toolbox Python yang saya bangun supaya seluruh alur kerja sawit berjalan di dalam ArcGIS.",
+  "en": "Python toolboxes I built so the whole palm workflow runs inside ArcGIS.",
+  "t": 1
+ },
+ "k76": {
+  "s": "Toolbox",
+  "id": "Semua",
+  "en": "All",
+  "t": 1
+ },
+ "k77": {
+  "s": "Toolbox",
+  "id": "Deteksi",
+  "en": "Detection",
+  "t": 1
+ },
+ "k78": {
+  "s": "Toolbox",
+  "id": "Perencanaan",
+  "en": "Planning",
+  "t": 1
+ },
+ "k79": {
+  "s": "Toolbox",
+  "id": "Deteksi pokok sawit (YOLO)",
+  "en": "Palm detection (YOLO)",
+  "t": 1
+ },
+ "k80": {
+  "s": "Toolbox",
+  "id": "Model YOLO sendiri untuk deteksi pokok sawit, lengkap dengan validasi akurasi.",
+  "en": "Own YOLO model for palm detection, complete with accuracy validation.",
+  "t": 1
+ },
+ "k81": {
+  "s": "Toolbox",
+  "id": "By : RASATRA",
+  "en": "By : RASATRA",
+  "t": 0
+ },
+ "k82": {
+  "s": "Toolbox",
+  "id": "Koreksi titik ganda",
+  "en": "Duplicate point correction",
+  "t": 1
+ },
+ "k83": {
+  "s": "Toolbox",
+  "id": "Merapikan titik ganda dari hasil deteksi otomatis.",
+  "en": "Cleans double points from automatic detection.",
+  "t": 1
+ },
+ "k84": {
+  "s": "Toolbox",
+  "id": "By : RASATRA",
+  "en": "By : RASATRA",
+  "t": 0
+ },
+ "k85": {
+  "s": "Toolbox",
+  "id": "Titik sisip pokok sawit",
+  "en": "Replanting (gap) points",
+  "t": 1
+ },
+ "k86": {
+  "s": "Toolbox",
+  "id": "Menemukan lokasi kosong yang perlu disisip.",
+  "en": "Finds empty spots to be replanted.",
+  "t": 1
+ },
+ "k87": {
+  "s": "Toolbox",
+  "id": "By : RASATRA",
+  "en": "By : RASATRA",
+  "t": 0
+ },
+ "k88": {
+  "s": "Toolbox",
+  "id": "Rencana pancang tanam",
+  "en": "Planting stake plan",
+  "t": 1
+ },
+ "k89": {
+  "s": "Toolbox",
+  "id": "Menyusun rencana pancang untuk land clearing.",
+  "en": "Generates the planting stake plan for land clearing.",
+  "t": 1
+ },
+ "k90": {
+  "s": "Toolbox",
+  "id": "By : RASATRA",
+  "en": "By : RASATRA",
+  "t": 0
+ },
+ "k91": {
+  "s": "Toolbox",
+  "id": "Garis jarak tanam antar pokok",
+  "en": "Planting distance lines",
+  "t": 1
+ },
+ "k92": {
+  "s": "Toolbox",
+  "id": "Empat tool, teruji pada data palm counting.",
+  "en": "Four tools, tested on palm counting data.",
+  "t": 1
+ },
+ "k93": {
+  "s": "Toolbox",
+  "id": "By : RASATRA",
+  "en": "By : RASATRA",
+  "t": 0
+ },
+ "k133": {
+  "s": "Toolbox",
+  "id": "Rencana blok baru otomatis",
+  "en": "Automatic new block plan",
+  "t": 1
+ },
+ "k134": {
+  "s": "Toolbox",
+  "id": "Membagi polygon AOI menjadi blok tanam sesuai orientasi, panjang, dan lebar blok, lengkap dengan luas tiap blok (Ha).",
+  "en": "Splits an AOI polygon into planting blocks by orientation, length, and width, with the area of each block in hectares.",
+  "t": 1
+ },
+ "k135": {
+  "s": "Toolbox",
+  "id": "By : RASATRA",
+  "en": "By : RASATRA",
+  "t": 0
+ },
+ "k94": {
+  "s": "Galeri",
+  "id": "Galeri",
+  "en": "Gallery",
+  "t": 1
+ },
+ "k131": {
+  "s": "Galeri",
+  "id": "Foto perjalanan karir",
+  "en": "Career journey photos",
+  "t": 1
+ },
+ "k132": {
+  "s": "Galeri",
+  "id": "Peta",
+  "en": "Maps",
+  "t": 1
+ },
+ "k95": {
+  "s": "Galeri",
+  "id": "Analisis spasial dari kuliah Perencanaan Wilayah dan Kota: lereng, arah hadap, kesesuaian lahan, dan sarana prasarana.",
+  "en": "Spatial analysis from my Urban and Regional Planning studies: slope, aspect, land suitability, and facilities.",
+  "t": 1
+ },
+ "k96": {
+  "s": "Karier dan sertifikasi",
+  "id": "Karier",
+  "en": "Career",
+  "t": 1
+ },
+ "k112": {
+  "s": "Karier dan sertifikasi",
+  "id": "Pelatihan &amp; sertifikasi",
+  "en": "Training &amp; certification",
+  "t": 1
+ },
+ "k127": {
+  "s": "Kontak",
+  "id": "Mari bekerja bersama",
+  "en": "Let's work together",
+  "t": 1
+ },
+ "k128": {
+  "s": "Kontak",
+  "id": "Terbuka untuk pekerjaan tetap, proyek freelance, dan kolaborasi GIS.",
+  "en": "Open to permanent positions, freelance projects, and GIS collaborations.",
+  "t": 1
+ },
+ "k129": {
+  "s": "Kontak",
+  "id": "Unduh CV",
+  "en": "Download CV",
+  "t": 1
+ },
+ "k130": {
+  "s": "Footer",
+  "id": "© 2026 Rangga Satria Putra · By : RASATRA",
+  "en": "© 2026 Rangga Satria Putra · By : RASATRA",
+  "t": 0
+ }
+}

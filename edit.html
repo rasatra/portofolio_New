@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Edit portofolio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;background:#F4F1EA;color:#1B2433}
+header{position:sticky;top:0;z-index:5;background:#0B1426;color:#fff;padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+header h1{font-size:17px;margin:0 auto 0 0}header input{padding:8px 12px;border-radius:8px;border:0;min-width:150px;flex:1;max-width:260px}
+button,.bt{background:#14B8A6;color:#06231F;border:0;border-radius:8px;padding:9px 14px;font:600 14px system-ui;cursor:pointer;text-decoration:none}
+button.o{background:#F59E0B}.bt.g{background:#2A3C5E;color:#fff}button.d{background:#FBE4E4;color:#991B1B;padding:6px 10px;font-size:13px}
+main{max-width:860px;margin:0 auto;padding:16px}
+.help{background:#fff;border-radius:12px;padding:12px 16px;margin-bottom:16px;font-size:14px}.help ol{margin:6px 0 0;padding-left:20px}
+h2{font-size:18px;margin:26px 0 8px;display:none;border-bottom:2px solid #14B8A6;padding-bottom:4px;display:flex;align-items:center;gap:10px}h2 button{margin-left:auto}
+.f{background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:10px;border-left:4px solid #E4DDCF}
+.f.chg{border-color:#F59E0B}.f.n{border-color:#DC2626}
+.f small{color:#6B7488;display:flex;gap:8px;flex-wrap:wrap;margin-bottom:4px}.bd{font-weight:600}.bd.a{color:#B45309}.bd.b{color:#B91C1C}.bd.c{color:#0F766E}
+textarea,input,select{width:100%;border:1px solid #D5CDBB;border-radius:8px;padding:8px;font:inherit;background:#fff}
+textarea{resize:none;overflow:hidden}textarea.en{background:#F1F3F6;color:#44506A;margin-top:6px;font-size:14px}
+.r{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}.r label{font-size:12px;color:#6B7488;display:block;margin-bottom:2px}
+.dt{display:flex;gap:6px}.dt select{flex:1.3}.dt input{flex:1}.cb{display:flex;align-items:center;gap:6px;font-size:13px;margin-top:4px}.cb input{width:auto}
+.no{font-size:12px;color:#6B7488;margin-top:4px}#st{font-size:13px;opacity:.85}
+@media(max-width:560px){.r{grid-template-columns:1fr}}
+.cat{background:#fff;border-radius:12px;margin:0 0 10px;border:1px solid #E4DDCF}.cat>summary{cursor:pointer;padding:13px 14px;font-weight:700;list-style:none;display:flex;align-items:center;gap:8px}.cat>summary::-webkit-details-marker{display:none}
+.cat>summary::before{content:'▸';transition:transform .2s;color:#0F766E}.cat[open]>summary::before{transform:rotate(90deg)}.cat[open]>summary{border-bottom:1px solid #E4DDCF}
+.cnt{margin-left:auto;font-size:12px;font-weight:600;color:#B45309}.bd2{padding:10px 12px 4px;background:#F4F1EA;border-radius:0 0 12px 12px}.addb{margin:0 0 10px}.tb2{display:flex;gap:8px;margin:0 0 12px}.tb2 button{background:#2A3C5E;color:#fff}
+</style>
+</head>
+<body>
+<header><h1>Edit portofolio</h1><input id="q" placeholder="Cari teks…"><span id="st"></span><button id="tr" class="o">Terjemahkan yang belum</button><button id="dl">Unduh content.json</button><a class="bt g" href="index.html" target="_blank">Buka website</a></header>
+<main>
+<div class="help"><b>Cara pakai:</b><ol><li>Pilih kategori di bawah ini (klik namanya untuk membuka). Ubah <b>Angka kunci</b>, <b>Karier</b>, dan <b>Pelatihan</b> di tiga kategori pertama. Urutannya diatur otomatis dari yang terbaru. Ubah teks lain di bagian <b>Teks halaman</b>.</li><li>Isi bahasa Indonesia saja. Terjemahan Inggris dibuat otomatis (kotak abu-abu) dan boleh kamu perbaiki.</li><li>Klik <b>Unduh content.json</b>, lalu di GitHub: Add file, Upload files, unggah file itu (menimpa yang lama), dan Commit.</li><li>Tunggu 1 sampai 2 menit, lalu muat ulang website. Draf tersimpan di browser ini sampai diunggah.</li><li>Foto sertifikat baru harus diunggah dulu ke folder <b>sertifikat</b> di GitHub, lalu tulis jalurnya (contoh: sertifikat/sert-baru.jpg) di kolom File.</li></ol></div>
+<div class="tb2"><button id="oa">Buka semua</button><button id="ca">Tutup semua</button></div>
+<div id="cats">
+<details class="cat" data-cat="Angka kunci (beranda)"><summary>Angka kunci (beranda)<span class="cnt"></span></summary><div class="bd2"><button id="as" class="addb">+ Tambah angka</button><div id="ps"></div></div></details>
+<details class="cat" data-cat="Karier (daftar)"><summary>Karier (daftar)<span class="cnt"></span></summary><div class="bd2"><button id="ak" class="addb">+ Tambah karier</button><div id="pk"></div></div></details>
+<details class="cat" data-cat="Pelatihan (daftar)"><summary>Pelatihan dan sertifikasi (daftar)<span class="cnt"></span></summary><div class="bd2"><button id="ap" class="addb">+ Tambah pelatihan</button><div id="pp"></div></div></details>
+<div id="m">Memuat…</div>
+</div>
+</main>
+<script>
+const $=s=>document.querySelector(s),J=x=>JSON.stringify(x),DM=new WeakMap();
+let C={},O={},K=[],P=[],S=[],OK='',OP='',OS='';
+const MN=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const GL=['Hectare Statement','Pratama Nusantara Sakti','Mahakarya Perdana Gemilang','Bangkit Santia Margo','Sinarmas Forestry','Sungai Budi','Raja Palma','To Be Secure','Secure','Project Leader','palm counting','orthomosaic','geodatabase','Metashape','Agisoft','ArcGIS','QGIS','YOLO','GeoAI','RASATRA','Autel','DJI','Garmin','Sentinel-2','Landsat','PlanetScope','toolbox','shapefile','DEM','GPS','KML','SHP','RKT','RKU','HGU','SiPongi','NASA FIRMS'].sort((a,b)=>b.length-a.length);
+const dec=(r,h)=>{if(h)return r;const t=document.createElement('textarea');t.innerHTML=r;return t.value};
+const enc=(v,h)=>h?v:v.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const fit=e=>{e.style.height='auto';e.style.height=e.scrollHeight+2+'px'};
+const esc=g=>g.replace(/[.*+?^${}()|[\]\\\-]/g,'\\$&');
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+function prot(t){const m=[];GL.forEach(g=>{t=t.replace(new RegExp('(?<![A-Za-z])'+esc(g)+'(?![A-Za-z])','gi'),x=>{m.push(x);return 'QX'+(m.length-1)+'XQ'})});return[t,m]}
+async function mm(t){const j=await(await fetch('https://api.mymemory.translated.net/get?langpair=id|en&q='+encodeURIComponent(t))).json();const r=j.responseData&&j.responseData.translatedText;if(j.responseStatus!=200||!r||/MYMEMORY WARNING/i.test(r))throw new Error('mm');return dec(r)}
+async function cr(t){const T=self.Translator;if(!T)throw new Error('no');const o={sourceLanguage:'id',targetLanguage:'en'};if(await T.availability(o)==='unavailable')throw new Error('no');return (await T.create(o)).translate(t)}
+async function tx(text){
+ const[p,m]=prot(text);const ch=[];let cur='';
+ p.split(/(?<=[.!?])\s+/).forEach(s=>{if((cur+' '+s).length>400&&cur){ch.push(cur);cur=s}else cur=cur?cur+' '+s:s});if(cur)ch.push(cur);
+ const out=[];for(const c of ch){try{out.push(await mm(c))}catch(e){out.push(await cr(c))}}
+ let r=out.join(' ');const found=(r.match(/QX\s*\d+\s*XQ/gi)||[]).length;
+ r=r.replace(/QX\s*(\d+)\s*XQ/gi,(_,i)=>m[i]||'');return{r,warn:found<m.length}}
+const draft=()=>{try{localStorage.setItem('rsd2',J({C,K,P,S}))}catch(e){}};
+function stat(){const ch=Object.keys(C).filter(k=>C[k].id!==O[k].id||C[k].en!==O[k].en).length,n=Object.keys(C).filter(k=>C[k].n).length+K.filter(r=>r.n).length+S.filter(r=>r.n).length;
+ const lst=(J(K)!==OK?1:0)+(J(P)!==OP?1:0)+(J(S)!==OS?1:0);const cc={};Object.keys(C).forEach(k=>{if(C[k].id!==O[k].id||C[k].en!==O[k].en)cc[C[k].s]=(cc[C[k].s]||0)+1});const lc={'Angka kunci (beranda)':J(S)!==OS,'Karier (daftar)':J(K)!==OK,'Pelatihan (daftar)':J(P)!==OP};
+ document.querySelectorAll('#cats details.cat').forEach(d=>{const c=d.dataset.cat,x=lc[c]!==undefined?(lc[c]?'diubah':''):(cc[c]?cc[c]+' diubah':'');d.querySelector('.cnt').textContent=x});
+ $('#st').textContent=ch+' teks diubah'+(lst?', angka/karier/pelatihan diubah':'')+(n?', '+n+' belum diterjemah':'')}
+function badge(k){const f=document.querySelector('[data-f="'+k+'"]');if(!f)return;const c=C[k],o=O[k],ch=c.id!==o.id||c.en!==o.en;
+ f.classList.toggle('chg',ch&&!c.n);f.classList.toggle('n',!!c.n);const b=f.querySelector('.bd');b.className='bd '+(c.n?'b':ch?'a':'c');b.textContent=c.n?'terjemahan belum diperbarui':ch?'diubah':'';stat()}
+async function trans(k){const c=C[k];if(!c.t)return;const f=document.querySelector('[data-f="'+k+'"]'),b=f.querySelector('.bd');b.textContent='menerjemahkan…';
+ try{const{r,warn}=await tx(dec(c.id,c.h));c.en=enc(r,c.h);delete c.n;f.querySelector('.en').value=r;fit(f.querySelector('.en'));if(warn)b.title='Periksa istilah teknis'}catch(e){c.n=1}
+ badge(k);draft()}
+function build(){
+ const m=$('#m');m.innerHTML='';let last='',box=null;
+ Object.keys(C).forEach(k=>{const c=C[k];if(c.s!==last){last=c.s;const dt=document.createElement('details');dt.className='cat';dt.dataset.cat=c.s;dt.innerHTML='<summary>'+c.s+'<span class="cnt"></span></summary><div class="bd2"></div>';m.append(dt);box=dt.querySelector('.bd2')}
+  const f=document.createElement('div');f.className='f';f.dataset.f=k;
+  f.innerHTML='<small><span>'+k+'</span><span class="bd"></span></small><textarea class="id"></textarea>'+(c.t?'<textarea class="en"></textarea>':'<div class="no">Nama atau istilah: sama di Indonesia dan Inggris.</div>');
+  const a=f.querySelector('.id');a.value=dec(c.id,c.h);box.append(f);
+  a.oninput=()=>{c.id=enc(a.value,c.h);if(!c.t)c.en=c.id;fit(a);badge(k);draft()};
+  a.onchange=()=>{if(c.t&&c.id!==O[k].id)trans(k)};
+  const e=f.querySelector('.en');if(e){e.value=dec(c.en,c.h);e.oninput=()=>{c.en=enc(e.value,c.h);delete c.n;fit(e);badge(k);draft()}}});
+ m.querySelectorAll('textarea').forEach(fit);Object.keys(C).forEach(badge)}
+const el=h=>{const d=document.createElement('div');d.className='f';d.innerHTML=h;return d};
+const ty=v=>String(v).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
+function dpick(val,cb){const w=document.createElement('div');w.className='dt';const[y,mo]=(val||'').split('-');
+ w.innerHTML='<select><option value="">Bulan</option>'+MN.map((n,i)=>{const v=String(i+1).padStart(2,'0');return '<option value="'+v+'"'+(mo==v?' selected':'')+'>'+n+'</option>'}).join('')+'</select><input type="number" min="1980" max="2100" placeholder="Tahun" value="'+(y||'')+'">';
+ const s=w.querySelector('select'),i=w.querySelector('input'),u=()=>cb(s.value&&i.value?i.value+'-'+s.value:'');s.onchange=u;i.oninput=u;return w}
+function cardK(r){const d=el('<small><span>Karier</span><span class="bd"></span></small><div class="r"><div><label>Jabatan</label><input class="j" value="'+ty(r.jabatan)+'"></div><div><label>Perusahaan</label><input class="p" value="'+ty(r.perusahaan)+'"></div><div><label>Mulai</label><span class="m1"></span></div><div><label>Selesai</label><span class="m2"></span><label class="cb"><input type="checkbox" class="now"> Masih berjalan</label></div></div><label style="font-size:12px;color:#6B7488">Uraian singkat (Indonesia)</label><textarea class="id"></textarea><textarea class="en" placeholder="Terjemahan Inggris otomatis"></textarea><button class="d" style="margin-top:8px">Hapus karier ini</button>');
+ DM.set(r,d);
+ const up=()=>{d.classList.toggle('n',!!r.n);const b=d.querySelector('.bd');b.className='bd b';b.textContent=r.n?'terjemahan belum diperbarui':'';draft();stat()};
+ const j=d.querySelector('.j'),p=d.querySelector('.p'),a=d.querySelector('.id'),e=d.querySelector('.en'),nw=d.querySelector('.now');
+ j.oninput=()=>{r.jabatan=j.value;up()};p.oninput=()=>{r.perusahaan=p.value;up()};
+ const m2=dpick(r.selesai,v=>{r.selesai=v;up()});d.querySelector('.m1').append(dpick(r.mulai,v=>{r.mulai=v;up()}));d.querySelector('.m2').append(m2);
+ nw.checked=!r.selesai;const sync=()=>{m2.style.display=nw.checked?'none':'';if(nw.checked)r.selesai=''};nw.onchange=()=>{sync();up()};sync();
+ a.value=r.uraian_id||'';e.value=r.uraian_en||'';
+ a.oninput=()=>{r.uraian_id=a.value;fit(a);up()};e.oninput=()=>{r.uraian_en=e.value;delete r.n;fit(e);up()};
+ a.onchange=async()=>{if(!a.value.trim())return;d.querySelector('.bd').textContent='menerjemahkan…';try{const x=await tx(a.value);r.uraian_en=x.r;e.value=x.r;fit(e);delete r.n}catch(x){r.n=1}up()};
+ d.querySelector('.d').onclick=()=>{if(confirm('Hapus karier ini?')){K.splice(K.indexOf(r),1);d.remove();draft();stat()}};
+ setTimeout(()=>{fit(a);fit(e);up()});return d}
+function cardP(r){const d=el('<small><span>Pelatihan</span></small><div class="r"><div><label>Judul pelatihan</label><input class="j" value="'+ty(r.judul)+'"></div><div><label>Penyelenggara</label><input class="p" value="'+ty(r.penyelenggara)+'"></div><div><label>Tahun (boleh dengan bulan, misal: Nov 2026)</label><input class="t" value="'+ty(r.tahun)+'"></div><div><label>File sertifikat (kosongkan jika belum ada)</label><input class="fl" placeholder="sertifikat/nama-file.jpg" value="'+ty(r.file||'')+'"></div></div><button class="d">Hapus pelatihan ini</button>');
+ const bind=(c,k)=>{const i=d.querySelector(c);i.oninput=()=>{r[k]=i.value;draft();stat()}};bind('.j','judul');bind('.p','penyelenggara');bind('.t','tahun');bind('.fl','file');
+ d.querySelector('.d').onclick=()=>{if(confirm('Hapus pelatihan ini?')){P.splice(P.indexOf(r),1);d.remove();draft();stat()}};return d}
+function cardS(r){const d=el('<small><span>Angka kunci</span><span class="bd"></span></small><div class="r"><div><label>Hitung otomatis dari</label><select class="au"><option value="">Isi manual</option><option value="tahun">Tahun sejak karier pertama</option><option value="karier">Jumlah karier</option><option value="pelatihan">Jumlah pelatihan</option></select></div><div><label>Angka atau kata besar</label><input class="nl"></div><div><label>Akhiran (misal +)</label><input class="ak"></div><div><label>Kata besar versi Inggris (jika bukan angka)</label><input class="ne"></div></div><label style="font-size:12px;color:#6B7488">Keterangan (Indonesia)</label><input class="li"><input class="le" placeholder="Terjemahan Inggris otomatis" style="margin-top:6px;background:#F1F3F6"><button class="d" style="margin-top:8px">Hapus angka ini</button>');
+ DM.set(r,d);const g=c=>d.querySelector(c),up=()=>{d.classList.toggle('n',!!r.n);const b=g('.bd');b.className='bd b';b.textContent=r.n?'terjemahan belum diperbarui':'';draft();stat()};
+ g('.au').value=r.auto||'';g('.nl').value=r.nilai||'';g('.ak').value=r.akhiran||'';g('.ne').value=r.nilai_en||'';g('.li').value=r.label_id||'';g('.le').value=r.label_en||'';
+ const lock=()=>{const a=!!g('.au').value;g('.nl').disabled=a;g('.ne').disabled=a;g('.nl').placeholder=a?'diisi otomatis':''};lock();
+ g('.au').onchange=()=>{r.auto=g('.au').value;lock();up()};
+ [['.nl','nilai'],['.ak','akhiran'],['.ne','nilai_en']].forEach(([c,k])=>g(c).oninput=()=>{r[k]=g(c).value;up()});
+ g('.li').oninput=()=>{r.label_id=g('.li').value;up()};g('.le').oninput=()=>{r.label_en=g('.le').value;delete r.n;up()};
+ g('.li').onchange=async()=>{if(!g('.li').value.trim())return;g('.bd').textContent='menerjemahkan…';try{const x=await tx(g('.li').value);r.label_en=x.r;g('.le').value=x.r;delete r.n}catch(x){r.n=1}up()};
+ g('.d').onclick=()=>{if(confirm('Hapus angka ini?')){S.splice(S.indexOf(r),1);d.remove();draft();stat()}};setTimeout(up);return d}
+function lists(){const a=$('#pk'),b=$('#pp'),c=$('#ps');a.innerHTML=b.innerHTML=c.innerHTML='';S.forEach(r=>c.append(cardS(r)));
+ K.slice().sort((x,y)=>y.mulai.localeCompare(x.mulai)).forEach(r=>a.append(cardK(r)));
+ const yr=p=>+((String(p.tahun).match(/\d{4}/)||[0])[0]);P.slice().sort((x,y)=>yr(y)-yr(x)).forEach(r=>b.append(cardP(r)))}
+$('#ak').onclick=()=>{const d=new Date(),r={id:'r'+Date.now(),jabatan:'',perusahaan:'',mulai:d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0'),selesai:'',uraian_id:'',uraian_en:''};K.push(r);$('#pk').prepend(cardK(r));draft();stat()};
+$('#as').onclick=()=>{const r={id:'s'+Date.now(),nilai:'',nilai_en:'',akhiran:'',auto:'',label_id:'',label_en:''};S.push(r);$('#ps').append(cardS(r));draft();stat()};
+$('#ap').onclick=()=>{const r={id:'p'+Date.now(),judul:'',penyelenggara:'',tahun:String(new Date().getFullYear()),file:''};P.push(r);$('#pp').prepend(cardP(r));draft();stat()};
+$('#q').oninput=e=>{const q=e.target.value.toLowerCase();document.querySelectorAll('#cats .f').forEach(f=>{f.style.display=!q||f.textContent.toLowerCase().includes(q)||[...f.querySelectorAll('textarea,input')].some(t=>t.value.toLowerCase().includes(q))?'':'none'});
+ document.querySelectorAll('#cats details.cat').forEach(d=>{const v=[...d.querySelectorAll('.f')].some(f=>f.style.display!='none');d.style.display=v?'':'none';if(q)d.open=v})};
+$('#oa').onclick=()=>document.querySelectorAll('#cats details.cat').forEach(d=>d.open=true);$('#ca').onclick=()=>document.querySelectorAll('#cats details.cat').forEach(d=>d.open=false);
+$('#tr').onclick=async()=>{for(const k of Object.keys(C))if(C[k].n){await trans(k);await wait(500)}
+ for(const r of S)if(r.n&&r.label_id){const d=DM.get(r);try{const x=await tx(r.label_id);r.label_en=x.r;delete r.n;if(d)d.querySelector('.le').value=x.r}catch(e){}if(d)d.classList.toggle('n',!!r.n);await wait(500)}
+ for(const r of K)if(r.n&&r.uraian_id){const d=DM.get(r);try{const x=await tx(r.uraian_id);r.uraian_en=x.r;delete r.n;if(d){d.querySelector('.en').value=x.r;fit(d.querySelector('.en'))}}catch(e){}if(d)d.classList.toggle('n',!!r.n);await wait(500)}draft();stat()};
+$('#dl').onclick=()=>{
+ if(K.some(r=>!r.jabatan.trim()||!r.mulai)){alert('Ada karier yang jabatan atau tanggal mulainya masih kosong. Lengkapi dulu.');return}
+ if(P.some(r=>!r.judul.trim()||!/\d{4}/.test(r.tahun))){alert('Ada pelatihan yang judulnya kosong atau tahunnya belum diisi (4 angka).');return}
+ if(S.some(r=>!r.label_id.trim()||(!r.auto&&!String(r.nilai).trim()))){alert('Ada angka kunci yang keterangan atau angkanya masih kosong. Lengkapi dulu.');return}
+ K.forEach(r=>{r.jabatan=r.jabatan.trim();r.perusahaan=(r.perusahaan||'').trim();r.uraian_id=(r.uraian_id||'').trim();r.uraian_en=(r.uraian_en||'').trim();r.selesai=r.selesai||''});P.forEach(r=>{r.judul=r.judul.trim();r.penyelenggara=(r.penyelenggara||'').trim();r.tahun=r.tahun.trim();r.file=(r.file||'').trim()});S.forEach(r=>{r.nilai=String(r.nilai||'').trim();r.nilai_en=(r.nilai_en||'').trim();r.akhiran=(r.akhiran||'').trim();r.auto=r.auto||'';r.label_id=r.label_id.trim();r.label_en=(r.label_en||'').trim()});draft();
+ const o={_stat:S.map(r=>({id:r.id,nilai:String(r.nilai||'').trim(),nilai_en:(r.nilai_en||'').trim(),akhiran:(r.akhiran||'').trim(),auto:r.auto||'',label_id:r.label_id.trim(),label_en:(r.label_en||'').trim()})),_karier:K.map(r=>({id:r.id,jabatan:r.jabatan.trim(),perusahaan:r.perusahaan.trim(),mulai:r.mulai,selesai:r.selesai||'',uraian_id:r.uraian_id.trim(),uraian_en:(r.uraian_en||'').trim()})),_pelatihan:P.map(r=>({id:r.id,judul:r.judul.trim(),penyelenggara:r.penyelenggara.trim(),tahun:r.tahun.trim(),file:(r.file||'').trim()}))};
+ Object.keys(C).forEach(k=>{const{s,id,en,t,h,n}=C[k];o[k]={s,id,en,t};if(h)o[k].h=1;if(n)o[k].n=1});
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([J(o)],{type:'application/json'}));a.download='content.json';a.click()};
+fetch('content.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{
+ K=(j._karier||[]).map(r=>({...r}));P=(j._pelatihan||[]).map(r=>({...r}));S=(j._stat||[]).map(r=>({...r}));OS=J(S);OK=J(K);OP=J(P);
+ O={};Object.keys(j).filter(k=>k[0]!='_').forEach(k=>O[k]=j[k]);C=JSON.parse(J(O));
+ try{const d=JSON.parse(localStorage.getItem('rsd2')||'null');if(d&&J(d)!==J({C,K,P,S})&&confirm('Ada draf yang belum diunggah. Lanjutkan draf itu?')){C=d.C;K=d.K;P=d.P;S=d.S||S}}catch(e){}
+ build();lists();document.querySelectorAll('#cats details.cat').forEach(d=>d.ontoggle=()=>{if(d.open)d.querySelectorAll('textarea').forEach(fit)});stat()}).catch(()=>{$('#m').textContent='content.json tidak bisa dibuka. Buka halaman ini lewat alamat website (rasatra.github.io/portofolio/edit.html), bukan dari file di perangkat.'});
+</script>
+</body>
+</html>

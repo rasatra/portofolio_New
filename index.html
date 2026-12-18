@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rangga Satria Putra – GIS Specialist · Drone Mapping</title>
+<meta name="description" content="Portofolio Rangga Satria Putra: GIS, drone mapping, dan perencanaan survei untuk perkebunan dan kehutanan. 9+ tahun pengalaman.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1426;--navy2:#13213B;--ivory:#F6F2EA;--teal:#14B8A6;--teal-d:#0F766E;--orange:#F59E0B;--blue:#2563EB;--ink:#1B2433;--mut:#5B6577;--serif:Fraunces,Georgia,serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;font:16px/1.65 var(--sans);color:var(--ink);background:var(--ivory)}
+img{max-width:100%;display:block;-webkit-user-drag:none}@media print{body{display:none!important}}.ct li[data-g]{cursor:pointer;text-decoration:underline dotted var(--teal-d);text-underline-offset:3px}.ct li[data-g]:hover{color:var(--teal-d)}a{color:inherit}
+h1,h2,h3{font-family:var(--serif);line-height:1.15}
+.dk{background:var(--navy);color:#E8EDF5}.dk .mut{color:#9FB0C8}.mut{color:var(--mut)}
+section{padding:72px 20px;position:relative}.w{max-width:1040px;margin:0 auto}
+h2{font-size:clamp(28px,5vw,40px);margin-bottom:8px}
+h2::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--orange);margin-right:12px;vertical-align:middle;box-shadow:0 0 0 5px rgba(245,158,11,.22)}
+.lead{max-width:62ch;margin-bottom:32px}
+#trk{position:fixed;right:6px;top:0;width:3px;height:0;background:repeating-linear-gradient(var(--teal) 0 8px,transparent 8px 14px);z-index:30;pointer-events:none}
+nav{position:fixed;z-index:40;left:6px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px;padding:9px 6px;border-radius:20px;background:rgba(11,20,38,.82);backdrop-filter:blur(10px);border:1px solid #243452;box-shadow:0 8px 28px rgba(0,0,0,.3)}
+nav a{display:flex;align-items:center;justify-content:center;width:14px;height:14px;font-size:0;color:#B8C5DA;text-decoration:none}
+nav a::before{content:"";width:8px;height:8px;border-radius:50%;background:#5B6B88;transition:.25s}
+nav a.on::before{width:11px;height:11px;background:var(--teal);box-shadow:0 0 0 4px rgba(20,184,166,.3)}
+#lg{position:fixed;top:12px;right:12px;z-index:41;background:var(--navy);color:#fff;border:1px solid var(--teal);border-radius:20px;padding:6px 14px;font:600 13px var(--sans);cursor:pointer}
+@media(min-width:800px){nav{left:18px;padding:10px;gap:4px;border-radius:18px}
+nav a{width:auto;height:auto;font-size:14px;padding:9px 18px;border-radius:12px;justify-content:flex-start;transition:.2s}
+nav a::before{display:none}nav a:hover{background:#1C2C4A}nav a.on{background:var(--teal);color:#06231F;font-weight:600}
+section{padding-left:150px;padding-right:30px}.st{border-left:130px solid var(--navy)}footer{padding-left:130px}}
+#beranda{min-height:100vh;padding-top:50px;display:flex;align-items:center;overflow:hidden}
+#beranda svg{position:absolute;inset:0;width:100%;height:100%;opacity:.5}
+#beranda svg g{animation:dr 40s ease-in-out infinite alternate}@keyframes dr{to{transform:translate(-30px,14px) scale(1.04)}}
+.hg{position:relative;display:grid;gap:28px;align-items:stretch}.hl{display:flex;flex-direction:column;justify-content:center}
+@media(min-width:800px){.hg{grid-template-columns:1.1fr .9fr}}
+.hg h1{font-size:clamp(40px,5.6vw,72px)}.hg h1 span{display:block;color:var(--teal)}
+.role{margin:22px 0 10px;font-size:20px;color:#fff}.sub{max-width:46ch;color:#B8C5DA}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.b{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:600;text-decoration:none;border:1px solid var(--teal);transition:transform .2s}
+.b:hover{transform:translateY(-2px)}.b.p{background:var(--orange);border-color:var(--orange);color:#2A1900}.b.s{color:#E8EDF5}
+.ph{position:relative;overflow:hidden;min-height:440px;-webkit-mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 88%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent),linear-gradient(to bottom,transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 16%;transform:scale(1.2);transform-origin:50% 22%}@media(min-width:800px){.ph{min-height:0}}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1px;background:#243452}
+.st div{background:var(--navy2);padding:24px 18px}.st b.t{font-size:26px;line-height:1.25;padding:6px 0}.st b{font:700 38px var(--serif);color:var(--orange);display:block}.st small{color:#9FB0C8;font-size:13px}
+.pf{display:grid;gap:28px}@media(min-width:800px){.pf{grid-template-columns:240px 1fr}}
+.pf img{width:200px;height:260px;object-fit:cover;border-radius:18px;border:4px solid #fff;box-shadow:0 10px 30px rgba(11,20,38,.18)}
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:28px}
+.sk div{padding-left:14px;border-left:3px solid var(--teal)}.sk div:nth-child(3n+2){border-color:var(--blue)}.sk div:nth-child(3n){border-color:var(--orange)}
+.sk h3{font-size:17px;font-family:var(--sans);font-weight:600}.sk p{font-size:14px;color:var(--mut)}
+.pj{background:#fff;border-radius:20px;padding:22px;margin-bottom:28px;box-shadow:0 2px 0 #E4DDCF}
+.pj h3{font-size:26px;margin-bottom:4px}.tag{font-size:13px;color:var(--teal-d);font-weight:600}
+.cols{display:grid;gap:14px;margin:16px 0}@media(min-width:800px){.cols{grid-template-columns:repeat(3,1fr)}}
+.cols p{font-size:15px}.cols b{display:block;font-size:13px;color:var(--teal-d);margin-bottom:2px}
+.cols div:last-child b{color:#B45309}
+.res{background:var(--navy);color:#fff;border-radius:12px;padding:12px 16px;font-size:15px;margin-top:6px}.res strong{color:var(--orange)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:16px}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;cursor:zoom-in;transition:transform .25s,box-shadow .25s}
+.gal img:hover{transform:scale(1.04);box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.ba{position:relative;border-radius:14px;overflow:hidden;margin-top:16px;aspect-ratio:1916/990;background:#000;user-select:none}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.af{clip-path:inset(0 50% 0 0)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}
+.bar{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--orange);pointer-events:none}
+.ba em{position:absolute;top:10px;font:600 12px var(--sans);font-style:normal;padding:4px 10px;border-radius:8px;color:#fff}
+.ba img.lgd{inset:auto 10px 10px auto;width:92px;height:auto;border-radius:8px;background:#fff;pointer-events:none}.ba .l{left:10px;background:#B91C1C}.ba .r{right:10px;background:#0F766E}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;background:#EEF6F5;border-radius:999px;padding:6px 14px;font-size:13px}.steps li::before{content:counter(s)". ";color:var(--teal-d);font-weight:700}
+.fl{display:flex;gap:8px;margin:12px 0 22px}
+.fl button{background:none;border:1px solid #2F4468;color:#C7D3E6;border-radius:999px;padding:7px 16px;font:500 14px var(--sans);cursor:pointer}
+.fl button.on{background:var(--teal);border-color:var(--teal);color:#06231F}
+.tc{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.tc article{background:var(--navy2);border:1px solid #243452;border-radius:16px;padding:16px}
+.tc article.hide{display:none}.tc h3{font:600 18px var(--sans);margin:12px 0 4px}.tc p{font-size:14px;color:#9FB0C8}
+.tc .gal{grid-template-columns:1fr 1fr;margin:0}.cr{font-size:12px;color:var(--orange);margin-top:8px;display:block}
+.tl{border-left:2px dashed var(--teal);margin-left:6px;padding-left:24px}
+.tl div{position:relative;margin-bottom:26px}.tl div::before{content:"";position:absolute;left:-32px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--ivory);border:3px solid var(--orange)}
+.tl time{font-size:13px;color:var(--teal-d);font-weight:600}.tl h3{font:600 18px var(--sans)}.tl p{font-size:15px;color:var(--mut)}
+.ct{columns:2 280px;font-size:15px;padding-left:18px}.ct li{margin-bottom:8px;break-inside:avoid}
+#kontak{text-align:center}#kontak h2{margin-bottom:12px}#kontak .btns{justify-content:center}
+footer{background:#070D1A;color:#7F90AC;text-align:center;padding:22px;font-size:13px}
+#lb{position:fixed;inset:0;background:rgba(5,9,18,.94);z-index:60;display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.o{display:flex;animation:fi .25s}@keyframes fi{from{opacity:0;transform:scale(.97)}}
+#lb img{max-height:78vh;max-width:96vw;border-radius:10px}#lb p{color:#C7D3E6;margin-top:12px;font-size:14px;text-align:center;max-width:70ch}
+#lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:24px;cursor:pointer}
+#lx{top:14px;right:14px}#lp{left:12px;top:50%}#ln{right:12px;top:50%}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+.tabs{display:flex;gap:8px;margin:14px 0 22px;flex-wrap:wrap}.tabs button{background:none;border:1px solid #C9C0AB;color:var(--ink);border-radius:999px;padding:8px 18px;font:500 14px var(--sans);cursor:pointer}.tabs button.on{background:var(--navy);border-color:var(--navy);color:#fff}.tp[hidden]{display:none}.ms{columns:3 220px;column-gap:12px}.ms figure{margin:0 0 12px;break-inside:avoid;position:relative}.ms img{width:100%;border-radius:12px;cursor:zoom-in;transition:transform .25s,box-shadow .25s}.ms img:hover{transform:scale(1.02);box-shadow:0 10px 24px rgba(0,0,0,.25)}.ms .no{position:absolute;right:10px;bottom:8px;font:500 11px var(--sans);letter-spacing:.1em;color:#fff;opacity:.5;pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.lgr{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;color:var(--mut);margin:8px 0 0}.lgr i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+.ba3{position:relative;border-radius:14px;overflow:hidden;margin-top:16px;background:#fff;border:1px solid #E4DDCF;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:ew-resize}
+.ba3 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba3 .l1{clip-path:inset(0 67% 0 0)}.ba3 .l2{clip-path:inset(0 34% 0 0)}
+.ba3 .hd{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:var(--orange);pointer-events:none}
+.ba3 .hd::after{content:"";position:absolute;top:50%;left:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(245,158,11,.3)}
+.ba3 em{position:absolute;top:8px;transform:translateX(-50%);font:600 11px var(--sans);font-style:normal;padding:3px 9px;border-radius:7px;color:#fff;white-space:nowrap;pointer-events:none}
+.ba3 .c1{background:#B45309}.ba3 .c2{background:#2563EB}.ba3 .c3{background:#0F766E}
+html[lang=en] .idt{display:none}html:not([lang=en]) .ent{display:none}.kv{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}.kv div{background:#EEF6F5;border-radius:12px;padding:10px 16px}.kv b{display:block;font:700 22px var(--serif);color:var(--teal-d)}.kv small{font-size:12px;color:var(--mut)}@media(max-width:560px){.ba3 em{font-size:10px;padding:2px 6px}}
+</style>
+</head>
+<body>
+<div id="trk"></div>
+<button id="lg" aria-label="Ganti bahasa">EN</button>
+<nav id="nv">
+<a data-k="k1" href="#beranda" data-en="Home">Beranda</a><a data-k="k2" href="#profil" data-en="Profile">Profil</a><a data-k="k3" href="#proyek" data-en="Projects">Proyek</a><a data-k="k4" href="#toolbox">Toolbox</a><a data-k="k5" href="#galeri" data-en="Gallery">Galeri</a><a data-k="k6" href="#karier" data-en="Career">Karier</a><a data-k="k7" href="#kontak" data-en="Contact">Kontak</a>
+</nav>
+
+<section id="beranda" class="dk">
+<svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#14B8A6" stroke-width="1" opacity=".5">
+<path d="M-50 420C100 360 180 440 320 380S520 300 650 360 820 330 860 300"/><path d="M-50 470C110 410 200 490 330 430S530 350 660 410 820 380 860 350"/><path d="M-50 520C120 460 210 540 340 480S540 400 670 460 820 430 860 400"/><path d="M-50 370C90 310 170 390 310 330S510 250 640 310 820 280 860 250"/><path d="M-50 320C80 260 160 340 300 280S500 200 630 260 820 230 860 200"/><path d="M-50 270C70 210 150 290 290 230S490 150 620 210 820 180 860 150"/>
+<ellipse cx="560" cy="150" rx="120" ry="60"/><ellipse cx="560" cy="150" rx="80" ry="38"/><ellipse cx="560" cy="150" rx="40" ry="18"/></g></svg>
+<div class="w hg"><div class="hl">
+<h1>Rangga <span data-k="k8">Satria Putra</span></h1>
+<p data-k="k9" class="role">GIS Specialist · Planning &amp; Survey · Drone Mapping</p>
+<p data-k="k10" class="sub" data-en="From the field to the map. 9+ years mapping plantations and forestry, with data that supports operational decisions.">Dari lapangan sampai peta. 9+ tahun memetakan perkebunan dan kehutanan, dengan data yang siap dipakai untuk keputusan operasional.</p>
+<div class="btns"><a data-k="k11" class="b p" href="#proyek" data-en="See projects">Lihat proyek</a><a data-k="k12" class="b s" href="#kontak" data-en="Contact me">Hubungi saya</a></div></div>
+<div class="ph"><img src="foto/profil/hero.jpg" alt="Rangga Satria Putra memegang remote drone di lapangan"></div></div>
+</section>
+
+<div class="st dk" id="st"><div><b data-n="9" data-f="+">0</b><small>tahun pengalaman</small></div><div><b class="t">Puluhan ribu</b><small>Ha areal yang sudah dikelola</small></div><div><b data-n="6">0</b><small>posisi karier</small></div><div><b data-n="10" data-f="+">0</b><small>pelatihan &amp; sertifikasi</small></div><div><b class="t">Otomasi GIS</b><small>aktif mengembangkan alat untuk mengotomasi pekerjaan GIS</small></div></div>
+
+<section id="profil"><div class="w">
+<div class="pf"><img src="foto/profil/profil.jpg" alt="Foto formal Rangga Satria Putra"><div>
+<h2 data-k="k20" data-en="Profile">Profil</h2>
+<p data-k="k21" class="lead" data-en="GIS professional who surveys in the field and processes the data himself: drone acquisition, orthomosaic and DEM, geodatabase, data QC, up to operational maps. Also builds his own ArcGIS toolboxes and trains a palm-detection model with YOLO. Leads survey teams and coordinates with silviculture, infrastructure, and estate teams.">Profesional GIS yang survei di lapangan dan mengolah datanya sendiri: akuisisi drone, orthomosaic dan DEM, geodatabase, QC data, sampai peta operasional. Juga membangun toolbox ArcGIS sendiri dan melatih model deteksi sawit dengan YOLO. Memimpin tim survei dan berkoordinasi dengan silvikultur, infrastruktur, dan tim kebun.</p>
+<p data-k="k22" class="mut" data-en="Universitas Terbuka, Urban and Regional Planning (2025 – present).">Universitas Terbuka, S1 Perencanaan Wilayah dan Kota (2025 – sekarang).</p></div></div>
+<div class="sk">
+<div><h3 data-k="k23">GIS &amp; Software</h3><p data-k="k24">ArcGIS Desktop &amp; Pro, QGIS, Global Mapper, eCognition Oil Palm Application, Microsoft Office</p></div>
+<div><h3 data-k="k25" data-en="Drone &amp; Photogrammetry">Drone &amp; Fotogrametri</h3><p data-k="k26">Agisoft Metashape, DJI Air 3S, Autel EVO II Pro V3</p></div>
+<div><h3 data-k="k27" data-en="Field Survey">Survei Lapangan</h3><p data-k="k28">Theodolite, Auto Level, GPS Garmin, kompas</p></div>
+<div><h3 data-k="k29">Remote Sensing</h3><p data-k="k30">Sentinel-2, Landsat, PlanetScope, Google Earth, SiPongi, NASA FIRMS</p></div>
+<div><h3 data-k="k31" data-en="Spatial Analysis">Analisis Spasial</h3><p data-k="k32" data-en="Thematic mapping, raster &amp; vector analysis, land cover, topology and geodatabase QC">Pemetaan tematik, analisis raster &amp; vektor, land cover, topology dan QC geodatabase</p></div>
+<div><h3 data-k="k33" data-en="Planning &amp; Reporting">Planning &amp; Reporting</h3><p data-k="k34">Micro planning, SOP, Dashboard GIS, Data Driven Pages &amp; Atlas</p></div>
+</div></div></section>
+
+<section id="proyek" style="background:#EFE9DC"><div class="w">
+<h2 data-k="k35" data-en="Featured projects">Proyek unggulan</h2>
+<p data-k="k36" class="lead mut" data-en="Each project: the problem, what I did, and the result. Tap a photo to enlarge.">Tiap proyek: masalahnya, yang saya kerjakan, dan hasilnya. Ketuk foto untuk memperbesar.</p>
+
+<article class="pj" id="mpg"><span data-k="k37" class="tag">PT Mahakarya Perdana Gemilang · 2024–2025</span>
+<h3 data-k="k38" data-en="Drone mapping workflow, first at the company">Alur drone mapping pertama di perusahaan</h3>
+<div class="cols">
+<div><b data-k="k39" data-en="Problem">Masalah</b><p data-k="k40" data-en="Company drones produced only ordinary documentation photos with no georeference, and planning relied on blurry Sentinel-2 imagery.">Drone perusahaan hanya menghasilkan foto dokumentasi tanpa georeferensi, dan perencanaan memakai citra Sentinel-2 yang kurang detail.</p></div>
+<div><b data-k="k41" data-en="Approach">Pendekatan</b><p data-k="k42" data-en="Set up a structured workflow with DJI Air 3S native waypoints, processing into orthomosaic, and overlay with existing SHP.">Menyusun alur terstruktur dengan waypoint native DJI Air 3S, diolah menjadi orthomosaic, lalu di-overlay dengan SHP yang ada.</p></div>
+<div><b data-k="k43" data-en="Result">Hasil</b><p data-k="k44" data-en="Flight results became geospatial data that can be analysed and overlaid.">Hasil terbang menjadi data geospasial yang bisa dianalisis dan di-overlay.</p></div></div>
+<div class="ba3" style="aspect-ratio:1252/603" role="group" aria-label="Geser dua gagang untuk membandingkan Sentinel-2, orthomosaic drone, dan digitasi landuse"><img src="foto/proyek/mpg-landuse.jpg" alt="Hasil digitasi landuse (Planted dan Road)"><img class="l2" src="foto/proyek/mpg-ortho.jpg" alt="Orthomosaic drone DJI Air 3S, 9 cm per piksel"><img class="l1" src="foto/proyek/mpg-sentinel.jpg" alt="Citra Sentinel-2, 10 m per piksel"><div class="hd"></div><div class="hd"></div><em data-k="k45" class="c1" data-en="Before: Sentinel-2">Sebelum: Sentinel-2</em><em data-k="k46" class="c2" data-en="After: orthomosaic">Sesudah: orthomosaic</em><em class="c3"><span class="idt">Digitasi landuse</span><span class="ent">Landuse digitizing</span></em></div>
+<div class="lgr"><span><i style="background:#A3FF73"></i>Planted</span><span><i style="background:#9C9C9C"></i>Road</span></div>
+<div class="kv"><div><b>9 cm</b><small><span class="idt">per piksel, orthomosaic drone</span><span class="ent">per pixel, drone orthomosaic</span></small></div><div><b>10 m</b><small><span class="idt">per piksel, Sentinel-2</span><span class="ent">per pixel, Sentinel-2</span></small></div><div><b>±111×</b><small><span class="idt">lebih rinci</span><span class="ent">finer detail</span></small></div></div>
+<ol class="steps"><li><span class="idt">Terbang waypoint (DJI Air 3S)</span><span class="ent">Waypoint flight (DJI Air 3S)</span></li><li><span class="idt">Olah di Metashape</span><span class="ent">Process in Metashape</span></li><li>Orthomosaic</li><li><span class="idt">Digitasi landuse</span><span class="ent">Landuse digitizing</span></li></ol>
+<div class="gal"><img data-g="mpg" src="foto/proyek/mpg-biasa.jpg" alt="Sebelum: foto udara biasa tanpa georeferensi" loading="lazy"><img data-g="mpg" src="foto/proyek/mpg-sentinel.jpg" alt="Sebelum: citra Sentinel-2 (10 m per piksel)" loading="lazy"><img data-g="mpg" src="foto/proyek/mpg-ortho.jpg" alt="Sesudah: orthomosaic drone DJI Air 3S (9 cm per piksel)" loading="lazy"><img data-g="mpg" src="foto/proyek/mpg-landuse.jpg" alt="Hasil digitasi landuse" loading="lazy"></div></article>
+
+<article class="pj"><span data-k="k47" class="tag" data-en="GIS &amp; Drone Survey · Autel EVO II Pro V3 · after the 200 Ha land survey">GIS &amp; Drone Survey · Autel EVO II Pro V3 · setelah survei lahan 200 Ha</span>
+<h3 data-k="k48" data-en="Drone mapping 3,100 Ha with palm counting">Drone mapping 3.100 Ha dengan palm counting</h3>
+<div class="cols">
+<div><b data-k="k49" data-en="Problem">Masalah</b><p data-k="k50" data-en="Palm population on thousands of hectares must be counted accurately and quickly.">Populasi pokok sawit di ribuan hektare harus dihitung akurat dan cepat.</p></div>
+<div><b data-k="k51" data-en="Approach">Pendekatan</b><p data-k="k52" data-en="Mission planning in KML, aerial acquisition, Metashape processing, landuse digitizing, automatic detection, then manual crosscheck in ArcGIS.">Perencanaan misi KML, akuisisi udara, pengolahan Metashape, digitasi landuse, deteksi otomatis, lalu cek manual di ArcGIS.</p></div>
+<div><b data-k="k53" data-en="Result">Hasil</b><p data-k="k54" data-en="Orthomosaic, DEM, landuse and land cover, and automatic detection of thousands of palms in one pipeline.">Orthomosaic, DEM, landuse dan land cover, serta deteksi otomatis ribuan pohon sawit dalam satu alur.</p></div></div>
+<ol class="steps"><li data-k="k55" data-en="Import data">Import data</li><li data-k="k56" data-en="Define blocks">Tentukan blok</li><li data-k="k57" data-en="Detect palms">Deteksi pokok</li><li data-k="k58" data-en="Analyze crown size">Analisis tajuk</li><li data-k="k59" data-en="Analyze anomaly">Analisis anomali</li><li data-k="k60" data-en="Export shapefile">Ekspor shapefile</li></ol>
+<div class="gal"><img data-g="d3" src="foto/proyek/d3100-akuisisi.jpg" alt="Akuisisi lapangan dengan remote Autel" loading="lazy"><img data-g="d3" src="foto/proyek/d3100-deteksi.jpg" alt="Deteksi otomatis pokok sawit" loading="lazy"><img data-g="d3" src="foto/proyek/d3100-cek.jpg" alt="Crosscheck palm counting di ArcGIS" loading="lazy"></div></article>
+
+<article class="pj"><span data-k="k61" class="tag">Project Leader · Sep 2025 – Jun 2026</span>
+<h3 data-k="k62" data-en="Land acquisition survey, ±200 Ha">Survei pembebasan lahan sawit ±200 Ha</h3>
+<div class="cols">
+<div><b data-k="k63" data-en="Problem">Masalah</b><p data-k="k64" data-en="Infrastructure planning needed clear land status, rivers, and water sources.">Perencanaan infrastruktur butuh status lahan, sungai, dan sumber air yang jelas.</p></div>
+<div><b data-k="k65" data-en="Approach">Pendekatan</b><p data-k="k66" data-en="Led a field GPS survey team with Garmin 79S, then digitized land status.">Memimpin tim survei GPS lapangan dengan Garmin 79S, lalu mendigitasi status lahan.</p></div>
+<div><b data-k="k67" data-en="Result">Hasil</b><p data-k="k68" data-en="Land classified as Secure and To Be Secure, reported to management.">Lahan terklasifikasi Secure dan To Be Secure, dilaporkan ke manajemen.</p></div></div>
+<div class="gal"><img data-g="ph" src="foto/proyek/lahan-kegiatan.jpg" alt="Kegiatan survei dan mapping pembebasan lahan" loading="lazy"><img data-g="ph" src="foto/proyek/lahan-gps.jpg" alt="Ukur lahan dengan GPS Garmin 79S" loading="lazy"><img data-g="ph" src="foto/proyek/lahan-lapangan.jpg" alt="Dokumentasi lapangan" loading="lazy"></div></article>
+
+<article class="pj"><span data-k="k69" class="tag">PT Raja Palma · Sungai Budi Group · 2026</span>
+<h3 data-k="k70" data-en="Spatial data and Hectare Statement, ±14,600 Ha">Data spasial dan Hectare Statement ±14.600 Ha</h3>
+<div data-k="k71" class="res" data-en="Drone survey, orthomosaic and DEM, landuse digitizing, geodatabase QC, palm census, and contractor payment mapping. Area results and palm counts are compiled into the Hectare Statement for the whole ±14,600 Ha estate. Also trained 4 GIS/drone pilots from 4 estates.">Survei drone, orthomosaic dan DEM, digitasi landuse, QC geodatabase, sensus pokok, dan payment mapping kontraktor. Hasil luasan dan palm counting disusun ke dalam Hectare Statement untuk seluruh areal ±14.600 Ha. Juga melatih 4 GIS/drone pilot dari 4 PT/kebun.</div>
+<div class="ba3" style="aspect-ratio:1730/495" role="group" aria-label="Geser dua gagang untuk membandingkan palm counting, digitasi, dan orthomosaic"><img src="foto/proyek/rp-ortho.jpg" alt="Orthomosaic satu petak PT Raja Palma"><img class="l2" src="foto/proyek/rp-digitasi.jpg" alt="Hasil digitasi landuse satu petak"><img class="l1" src="foto/proyek/rp-counting.jpg" alt="Hasil palm counting satu petak"><div class="hd"></div><div class="hd"></div><em class="c1">Palm counting</em><em data-k="k73" class="c2" data-en="Landuse digitizing">Digitasi landuse</em><em data-k="k72" class="c3">Orthomosaic</em></div><div class="lgr"><span><i style="background:#55FF00"></i>Planted</span><span><i style="background:#73DFFF"></i>Canal</span><span><i style="background:#C8C8C8"></i>Road</span><span><i style="background:#F59E0B"></i>Tree</span></div>
+<div class="gal"><img data-g="rp" src="foto/proyek/rp-counting.jpg" alt="Hasil palm counting satu petak PT Raja Palma" loading="lazy"><img data-g="rp" src="foto/proyek/rp-digitasi.jpg" alt="Hasil digitasi landuse PT Raja Palma" loading="lazy"><img data-g="rp" src="foto/proyek/rp-ortho.jpg" alt="Orthomosaic PT Raja Palma" loading="lazy"></div></article>
+</div></section>
+
+<section id="toolbox" class="dk"><div class="w">
+<h2 data-k="k74">Toolbox ArcGIS</h2>
+<p data-k="k75" class="lead mut" data-en="Python toolboxes I built so the whole palm workflow runs inside ArcGIS.">Toolbox Python yang saya bangun supaya seluruh alur kerja sawit berjalan di dalam ArcGIS.</p>
+<div class="fl"><button data-k="k76" class="on" data-f="all" data-en="All">Semua</button><button data-k="k77" data-f="d" data-en="Detection">Deteksi</button><button data-k="k78" data-f="p" data-en="Planning">Perencanaan</button></div>
+<div class="tc">
+<article data-c="d"><div class="gal"><img data-g="t1" src="foto/toolbox/tb-deteksi-alat.jpg" alt="Toolbox Deteksi Pokok Sawit: penggunaan" loading="lazy"><img data-g="t1" src="foto/toolbox/tb-deteksi-hasil.jpg" alt="Toolbox Deteksi Pokok Sawit: hasil" loading="lazy"></div><h3 data-k="k79" data-en="Palm detection (YOLO)">Deteksi pokok sawit (YOLO)</h3><p data-k="k80" data-en="Own YOLO model for palm detection, complete with accuracy validation.">Model YOLO sendiri untuk deteksi pokok sawit, lengkap dengan validasi akurasi.</p><span data-k="k81" class="cr">By : RASATRA</span></article>
+<article data-c="d"><div class="gal"><img data-g="t2" src="foto/toolbox/tb-ganda-alat.jpg" alt="Koreksi titik ganda: sebelum" loading="lazy"><img data-g="t2" src="foto/toolbox/tb-ganda-hasil.jpg" alt="Koreksi titik ganda: hasil" loading="lazy"></div><h3 data-k="k82" data-en="Duplicate point correction">Koreksi titik ganda</h3><p data-k="k83" data-en="Cleans double points from automatic detection.">Merapikan titik ganda dari hasil deteksi otomatis.</p><span data-k="k84" class="cr">By : RASATRA</span></article>
+<article data-c="d"><div class="gal"><img data-g="t3" src="foto/toolbox/tb-sisip-alat.jpg" alt="Titik sisip pokok sawit: alat" loading="lazy"><img data-g="t3" src="foto/toolbox/tb-sisip-hasil.jpg" alt="Titik sisip pokok sawit: hasil" loading="lazy"></div><h3 data-k="k85" data-en="Replanting (gap) points">Titik sisip pokok sawit</h3><p data-k="k86" data-en="Finds empty spots to be replanted.">Menemukan lokasi kosong yang perlu disisip.</p><span data-k="k87" class="cr">By : RASATRA</span></article>
+<article data-c="p"><div class="gal"><img data-g="t4" src="foto/toolbox/tb-pancang-alat.jpg" alt="Rencana pancang tanam: alat" loading="lazy"><img data-g="t4" src="foto/toolbox/tb-pancang-hasil.jpg" alt="Rencana pancang tanam: hasil" loading="lazy"></div><h3 data-k="k88" data-en="Planting stake plan">Rencana pancang tanam</h3><p data-k="k89" data-en="Generates the planting stake plan for land clearing.">Menyusun rencana pancang untuk land clearing.</p><span data-k="k90" class="cr">By : RASATRA</span></article>
+<article data-c="p"><div class="gal"><img data-g="t5" src="foto/toolbox/tb-jarak-alat.jpg" alt="Garis jarak tanam: alat" loading="lazy"><img data-g="t5" src="foto/toolbox/tb-jarak-hasil.jpg" alt="Garis jarak tanam: hasil" loading="lazy"></div><h3 data-k="k91" data-en="Planting distance lines">Garis jarak tanam antar pokok</h3><p data-k="k92" data-en="Four tools, tested on palm counting data.">Empat tool, teruji pada data palm counting.</p><span data-k="k93" class="cr">By : RASATRA</span></article>
+<article data-c="p"><div class="gal"><img data-g="t6" src="foto/toolbox/tb-blok-alat.jpg" alt="Rencana blok baru: alat" loading="lazy"><img data-g="t6" src="foto/toolbox/tb-blok-hasil.jpg" alt="Rencana blok baru: hasil" loading="lazy"><img data-g="t6" src="foto/toolbox/tb-blok-hasil2.jpg" alt="Rencana blok baru: hasil (variasi)" style="display:none"><img data-g="t6" src="foto/toolbox/tb-blok-detail.jpg" alt="Rencana blok baru: detail hasil" style="display:none"></div><h3 data-k="k133" data-en="Automatic new block plan">Rencana blok baru otomatis</h3><p data-k="k134" data-en="Splits an AOI polygon into planting blocks by orientation, length, and width, with the area of each block in hectares.">Membagi polygon AOI menjadi blok tanam sesuai orientasi, panjang, dan lebar blok, lengkap dengan luas tiap blok (Ha).</p><span class="cr" data-k="k135">By : RASATRA</span></article>
+</div></div></section>
+
+<section id="galeri"><div class="w"><h2 data-k="k94" data-en="Gallery">Galeri</h2><div class="tabs"><button class="on" data-t="foto" data-k="k131" data-en="Career journey photos">Foto perjalanan karir</button><button data-t="peta" data-k="k132" data-en="Maps">Peta</button></div><div class="tp" id="tp-foto"><div class="ms"><figure><img data-g="gh" src="foto/galeri/gh-01.jpg" alt="Foto perjalanan karir 1" loading="lazy"><span class="no">01</span></figure><figure><img data-g="gh" src="foto/galeri/gh-02.jpg" alt="Foto perjalanan karir 2" loading="lazy"><span class="no">02</span></figure><figure><img data-g="gh" src="foto/galeri/gh-03.jpg" alt="Foto perjalanan karir 3" loading="lazy"><span class="no">03</span></figure><figure><img data-g="gh" src="foto/galeri/gh-04.jpg" alt="Foto perjalanan karir 4" loading="lazy"><span class="no">04</span></figure><figure><img data-g="gh" src="foto/galeri/gh-05.jpg" alt="Foto perjalanan karir 5" loading="lazy"><span class="no">05</span></figure><figure><img data-g="gh" src="foto/galeri/gh-06.jpg" alt="Foto perjalanan karir 6" loading="lazy"><span class="no">06</span></figure><figure><img data-g="gh" src="foto/galeri/gh-07.jpg" alt="Foto perjalanan karir 7" loading="lazy"><span class="no">07</span></figure><figure><img data-g="gh" src="foto/galeri/gh-08.jpg" alt="Foto perjalanan karir 8" loading="lazy"><span class="no">08</span></figure><figure><img data-g="gh" src="foto/galeri/gh-09.jpg" alt="Foto perjalanan karir 9" loading="lazy"><span class="no">09</span></figure><figure><img data-g="gh" src="foto/galeri/gh-10.jpg" alt="Foto perjalanan karir 10" loading="lazy"><span class="no">10</span></figure><figure><img data-g="gh" src="foto/galeri/gh-11.jpg" alt="Foto perjalanan karir 11" loading="lazy"><span class="no">11</span></figure><figure><img data-g="gh" src="foto/galeri/gh-12.jpg" alt="Foto perjalanan karir 12" loading="lazy"><span class="no">12</span></figure><figure><img data-g="gh" src="foto/galeri/gh-13.jpg" alt="Foto perjalanan karir 13" loading="lazy"><span class="no">13</span></figure><figure><img data-g="gh" src="foto/galeri/gh-14.jpg" alt="Foto perjalanan karir 14" loading="lazy"><span class="no">14</span></figure></div></div><div class="tp" id="tp-peta" hidden><p data-k="k95" class="lead mut" data-en="Spatial analysis from my Urban and Regional Planning studies: slope, aspect, land suitability, and facilities.">Analisis spasial dari kuliah Perencanaan Wilayah dan Kota: lereng, arah hadap, kesesuaian lahan, dan sarana prasarana.</p><div class="gal" style="grid-template-columns:repeat(auto-fill,minmax(190px,1fr))">
+<img data-g="pt" src="foto/peta/peta-slope-loa.jpg" alt="Peta kemiringan lereng Kec. Loa Janan Ilir" loading="lazy"><img data-g="pt" src="foto/peta/peta-aspect-loa.jpg" alt="Peta arah hadap (aspect) Kec. Loa Janan Ilir" loading="lazy"><img data-g="pt" src="foto/peta/peta-admin-loa.jpg" alt="Peta batas administrasi Kec. Loa Janan Ilir" loading="lazy"><img data-g="pt" src="foto/peta/peta-sarpras-pend.jpg" alt="Peta sarpras pendidikan Kec. Loa Janan Ilir" loading="lazy"><img data-g="pt" src="foto/peta/peta-sarpras-citra.jpg" alt="Peta sarpras overlay citra Kec. Loa Janan Ilir" loading="lazy"><img data-g="pt" src="foto/peta/peta-admin-samarinda.jpg" alt="Peta batas administrasi Kota Samarinda" loading="lazy"><img data-g="pt" src="foto/peta/peta-slope-me.jpg" alt="Peta analisis slope Muara Enim" loading="lazy"><img data-g="pt" src="foto/peta/peta-admin-me.jpg" alt="Peta administrasi Kabupaten Muara Enim" loading="lazy"></div></div></div></section>
+
+<section id="karier" style="background:#EFE9DC"><div class="w">
+<h2 data-k="k96" data-en="Career">Karier</h2><p class="lead"></p>
+<div class="tl" id="tl">
+<div><time>Jul 2026 – sekarang</time><h3>GIS &amp; Drone Assistant · PT Raja Palma (Sungai Budi Group)</h3><p>Perkebunan kelapa sawit ±14.600 Ha. Survei drone, geodatabase, palm counting GeoAI, melatih pilot.</p></div>
+<div><time>Sep 2025 – Jun 2026</time><h3>Project Leader · GIS &amp; Drone Survey</h3><p>Survei akuisisi lahan ±200 Ha dan pemetaan drone ±3.100 Ha.</p></div>
+<div><time>Des 2024 – Sep 2025</time><h3>Operational Planner · PT Mahakarya Perdana Gemilang (Sinarmas Forestry)</h3><p>Konsesi ±30.000 Ha. Master plan RKT/RKU, peta operasional, dashboard rawan kebakaran, tim 5 orang.</p></div>
+<div><time>Mei 2020 – Des 2024</time><h3>GIS Staff · PT Pratama Nusantara Sakti</h3><p>Perkebunan tebu ±30.000 Ha. Geodatabase, micro planning, monitoring drone, survei germinasi dan inventori.</p></div>
+<div><time>Sep 2017 – Mei 2020</time><h3>Planning Survey &amp; QA · PT Bangkit Santia Margo</h3><p>Quality assessment, survei inventori, dan land surveying dengan Auto Level, kompas, dan GPS.</p></div>
+</div>
+<h2 data-k="k112" style="margin-top:48px" data-en="Training &amp; certification">Pelatihan &amp; sertifikasi</h2><p class="lead"></p>
+<ul class="ct" id="ct">
+<li data-g="cert" data-src="sertifikat/sert-ndvi.jpg" title="Klik untuk lihat sertifikat">Pengolahan Foto Udara Multispektral &amp; NDVI – Aksara (Nov 2026)</li>
+<li data-g="cert" data-src="sertifikat/sert-ut.jpg" title="Klik untuk lihat sertifikat">Klinik SIG Dasar Batch 13 – Universitas Terbuka (2026)</li>
+<li data-g="cert" data-src="sertifikat/sert-geoai.jpg" title="Klik untuk lihat sertifikat">GeoAI: Deep Learning Deteksi Pohon Sawit – Geonata (2025)</li>
+<li data-g="cert" data-src="sertifikat/sert-ppk.jpg" title="Klik untuk lihat sertifikat">Pengolahan Foto Udara PPK pada UAV – Geodemy.id (2025)</li>
+<li data-g="cert" data-src="sertifikat/sert-drone-pemetaan.jpg" title="Klik untuk lihat sertifikat">Drone untuk Pemetaan – Geonata (2025)</li>
+<li data-g="cert" data-src="sertifikat/sert-hutan-lindung.jpg" title="Klik untuk lihat sertifikat">GIS untuk Kawasan Hutan Lindung – Langen Teknik Satria (2025)</li>
+<li data-g="cert" data-src="sertifikat/sert-webinar-gnss.jpg" title="Klik untuk lihat sertifikat">Webinar Blunder Pengolahan Data GNSS – Geodemy.id (2025)</li>
+<li data-g="cert" data-src="sertifikat/sert-webinar-geoai.jpg" title="Klik untuk lihat sertifikat">Webinar Revolusi GeoAI: Machine Learning dan Deep Learning – Geodemy.id (2025)</li>
+<li data-g="cert" data-src="sertifikat/sert-webinar-drone-kota.jpg" title="Klik untuk lihat sertifikat">Webinar Pemanfaatan Drone untuk Perkotaan – Geodemy.id (2025)</li>
+<li data-g="cert" data-src="sertifikat/sert-qgis.jpg" title="Klik untuk lihat sertifikat">Bootcamp QGIS Analisis Geospasial – Aksara Lab (2024)</li>
+<li data-g="cert" data-src="sertifikat/sert-dem.jpg" title="Klik untuk lihat sertifikat">Pengolahan Foto Udara, DEM &amp; Orthophoto – Aksara Consultant (2024)</li>
+<li data-g="cert" data-src="sertifikat/sert-foto-udara.jpg" title="Klik untuk lihat sertifikat">Pengolahan Foto Udara – Aksara Consultant (2024)</li>
+<li data-g="cert" data-src="sertifikat/sert-metashape.jpg" title="Klik untuk lihat sertifikat">Drone Imagery Processing, Agisoft Metashape – Langen Teknik Satria (2024)</li>
+<li data-g="cert" data-src="sertifikat/sert-ot.jpg" title="Klik untuk lihat sertifikat">Operational Training Program Batch 16 – PT Pratama Nusantara Sakti (2020)</li>
+</ul></div></section>
+
+<section id="kontak" class="dk"><div class="w">
+<h2 data-k="k127" data-en="Let's work together">Mari bekerja bersama</h2>
+<p data-k="k128" class="lead mut" style="margin:0 auto 28px" data-en="Open to full-time roles, freelance projects, and GIS collaboration. Based in Ogan Ilir, South Sumatra.">Terbuka untuk pekerjaan tetap, proyek freelance, dan kolaborasi GIS. Berbasis di Ogan Ilir, Sumatera Selatan.</p>
+<div class="btns"><a class="b p" href="mailto:ranggasatriaputra14@gmail.com">ranggasatriaputra14@gmail.com</a><a class="b s" href="https://linkedin.com/in/ranggasatriaputra" target="_blank" rel="noopener">LinkedIn</a><a data-k="k129" class="b s" href="dokumen/CV-Rangga-Satria-Putra.pdf" download data-en="Download CV">Unduh CV</a></div></div></section>
+<footer data-k="k130">© 2026 Rangga Satria Putra · By : RASATRA</footer>
+
+<div id="lb" role="dialog" aria-modal="true"><button id="lx" aria-label="Tutup">×</button><button id="lp" aria-label="Sebelumnya">‹</button><img id="li" alt=""><button id="ln" aria-label="Berikutnya">›</button><p id="lc"></p></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+/* bahasa */
+let tr=[],en=false,DK=null,DP=null,DS=null;
+const BID=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'],BEN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmt=v=>(en?BEN:BID)[+v.slice(5,7)-1]+' '+v.slice(0,4),xe=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'),yr=p=>+((String(p.tahun).match(/\d{4}/)||[0])[0]);
+function sv(s){let v=s.nilai;if(s.auto=='karier'&&DK)v=DK.length;else if(s.auto=='pelatihan'&&DP)v=DP.length;else if(s.auto=='tahun'&&DK&&DK.length){const m=DK.map(r=>r.mulai).sort()[0],d=new Date();v=Math.floor(((d.getFullYear()-+m.slice(0,4))*12+(d.getMonth()+1-+m.slice(5,7)))/12)}return String(v)}
+function rendS(){if(!DS||!$('#st'))return;$('#st').innerHTML=DS.map(s=>{const v=sv(s),n=/^\d+$/.test(v);return '<div><b'+(n?' data-n="'+v+'"'+(s.akhiran?' data-f="'+xe(s.akhiran)+'"':''):' class="t"')+'>'+(n?'0':xe(en&&s.nilai_en&&!s.auto?s.nilai_en:v))+'</b><small>'+xe(en&&s.label_en?s.label_en:s.label_id)+'</small></div>'}).join('');obs()}
+function rend(){
+ rendS();
+ if(DK)$('#tl').innerHTML=DK.slice().sort((a,b)=>b.mulai.localeCompare(a.mulai)).map(r=>'<div><time>'+fmt(r.mulai)+' – '+(r.selesai?fmt(r.selesai):en?'now':'sekarang')+'</time><h3>'+xe(r.jabatan)+(r.perusahaan?' · '+xe(r.perusahaan):'')+'</h3><p>'+xe(en&&r.uraian_en?r.uraian_en:r.uraian_id)+'</p></div>').join('');
+ if(DP)$('#ct').innerHTML=DP.slice().sort((a,b)=>yr(b)-yr(a)).map(p=>'<li'+(p.file?' data-g="cert" data-src="'+xe(p.file)+'" title="Klik untuk lihat sertifikat"':'')+'>'+xe(p.judul)+' – '+xe(p.penyelenggara)+' ('+xe(p.tahun)+')</li>').join('')}
+function initLang(){tr=$$('[data-k]');tr.forEach(e=>{e.dataset.id=e.innerHTML;if(!e.dataset.en)e.dataset.en=e.innerHTML})}
+fetch('content.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(c=>{$$('[data-k]').forEach(e=>{const v=c[e.dataset.k];if(v){e.innerHTML=v.id;e.dataset.en=v.en}});DK=Array.isArray(c._karier)?c._karier:null;DP=Array.isArray(c._pelatihan)?c._pelatihan:null;DS=Array.isArray(c._stat)&&c._stat.length?c._stat:null;rend()}).catch(()=>{}).then(initLang);
+$('#lg').onclick=()=>{en=!en;tr.forEach(e=>e.innerHTML=en?e.dataset.en:e.dataset.id);document.documentElement.lang=en?'en':'id';$('#lg').textContent=en?'ID':'EN';rend()};
+/* track + menu aktif */
+const secs=$$('section'),links=$$('nav a');
+function sc(){const h=document.documentElement,p=scrollY/(h.scrollHeight-innerHeight);$('#trk').style.height=Math.min(100,p*100)+'vh';
+let cur=secs[0].id;secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.hash=='#'+cur))}
+addEventListener('scroll',sc,{passive:true});sc();
+/* counter */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;io.unobserve(x.target);const e=x.target,n=+e.dataset.n,f=e.dataset.f||'';let t0;
+const step=t=>{t0=t0||t;const k=Math.min(1,(t-t0)/1200);e.textContent=Math.round(n*(1-Math.pow(1-k,3))).toLocaleString('id-ID')+f;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+const obs=()=>$$('[data-n]').forEach(e=>io.observe(e));obs();
+/* slider */
+$$('.ba').forEach(b=>b.querySelector('input').oninput=e=>{const v=e.target.value;b.querySelector('.af').style.clipPath=`inset(0 ${100-v}% 0 0)`;b.querySelector('.bar').style.left=v+'%'});
+/* filter */
+$$('.fl button').forEach(b=>b.onclick=()=>{$$('.fl button').forEach(x=>x.classList.toggle('on',x==b));$$('.tc article').forEach(a=>a.classList.toggle('hide',b.dataset.f!='all'&&a.dataset.c!=b.dataset.f))});
+/* lightbox */
+let g=[],i=0,sx=0;const lb=$('#lb');
+const S=m=>m.dataset.src||m.src,A=m=>m.alt||m.textContent.trim();
+function show(){const m=g[i];$('#li').src=S(m);$('#li').alt=A(m);$('#lc').textContent=A(m)+'  ('+(i+1)+'/'+g.length+')'}
+document.addEventListener('click',e=>{const m=e.target.closest('[data-g]');if(!m)return;g=$$('[data-g="'+m.dataset.g+'"]');i=g.indexOf(m);show();lb.classList.add('o')});
+const cl=()=>lb.classList.remove('o'),mv=d=>{i=(i+d+g.length)%g.length;show()};
+$('#lx').onclick=cl;$('#lp').onclick=()=>mv(-1);$('#ln').onclick=()=>mv(1);lb.onclick=e=>{if(e.target==lb)cl()};
+addEventListener('keydown',e=>{if(!lb.classList.contains('o'))return;if(e.key=='Escape')cl();if(e.key=='ArrowLeft')mv(-1);if(e.key=='ArrowRight')mv(1)});
+lb.ontouchstart=e=>sx=e.touches[0].clientX;lb.ontouchend=e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)mv(d<0?1:-1)};
+$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.classList.toggle('on',x==b));$$('.tp').forEach(p=>p.hidden=p.id!=='tp-'+b.dataset.t)});
+$$('.ba3').forEach(b=>{let A=33,B=66,act=0,dn=false;const l1=b.querySelector('.l1'),l2=b.querySelector('.l2'),h=b.querySelectorAll('.hd'),c=b.querySelectorAll('em');
+function set(){l1.style.clipPath='inset(0 '+(100-A)+'% 0 0)';l2.style.clipPath='inset(0 '+(100-B)+'% 0 0)';h[0].style.left=A+'%';h[1].style.left=B+'%';c[0].style.left=A/2+'%';c[1].style.left=(A+B)/2+'%';c[2].style.left=(B+100)/2+'%'}
+const pos=e=>{const r=b.getBoundingClientRect();return Math.max(0,Math.min(100,(e.clientX-r.left)/(r.width||1)*100))};
+const mv=e=>{const x=pos(e);if(act==0)A=Math.max(10,Math.min(x,B-14));else B=Math.min(90,Math.max(x,A+14));set()};
+b.addEventListener('pointerdown',e=>{const x=pos(e);act=Math.abs(x-A)<=Math.abs(x-B)?0:1;dn=true;if(b.setPointerCapture)try{b.setPointerCapture(e.pointerId)}catch(_){}mv(e)});
+b.addEventListener('pointermove',e=>{if(dn)mv(e)});['pointerup','pointercancel'].forEach(t=>b.addEventListener(t,()=>{dn=false}));set()});
+/* proteksi dasar */
+['contextmenu','copy','cut','dragstart','selectstart'].forEach(t=>addEventListener(t,e=>e.preventDefault()));
+addEventListener('keydown',e=>{const k=e.key.toLowerCase(),c=e.ctrlKey||e.metaKey;if(k=='printscreen'||k=='f12'||(c&&['c','s','p','u','a','x'].includes(k))||(c&&e.shiftKey&&['i','j','c','s'].includes(k)))e.preventDefault()});
+addEventListener('keyup',e=>{if(e.key=='PrintScreen'){try{navigator.clipboard.writeText('')}catch(_){}document.body.style.filter='blur(18px)';setTimeout(()=>document.body.style.filter='',1500)}});
+</script>
+</body>
+</html>
